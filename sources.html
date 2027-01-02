@@ -26,177 +26,187 @@
   <meta name="msapplication-config" content="https://japanhazardmap.github.io/browserconfig.xml" />
   <title>データ出典・基準年度一覧 - Japan Hazard Map</title>
   <style>
-    body { font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; margin: 0; padding: 20px; background: #f8fafc; color: #0f172a; line-height: 1.6; }
-    .container { max-width: 980px; margin: 0 auto; background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 20px 24px; }
-    h1 { font-size: 20px; margin: 0 0 8px; }
-    .meta { font-size: 12.5px; color: #475569; margin-bottom: 14px; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; margin: 0; padding: 16px; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+    .container { max-width: 980px; margin: 0 auto; background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 20px 24px; overflow-wrap: break-word; }
+    h1 { font-size: 20px; margin: 0 0 8px; line-height: 1.35; }
+    .meta { font-size: 12.5px; color: #475569; margin-bottom: 14px; line-height: 1.7; }
     .notice { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 6px; padding: 10px 12px; font-size: 13px; margin-bottom: 16px; }
-    table { width: 100%; border-collapse: collapse; font-size: 13px; }
-    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
-    th { background: #1e293b; color: #f8fafc; }
+    .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #cbd5e1; border-radius: 6px; }
+    table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid #cbd5e1; border-right: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
+    th:last-child, td:last-child { border-right: none; }
+    th { background: #1e293b; color: #f8fafc; white-space: nowrap; }
     tr:nth-child(even) { background: #f8fafc; }
     a { color: #0284c7; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .footer { margin-top: 18px; padding-top: 12px; border-top: 1px solid #e2e8f0; font-size: 12px; color: #475569; }
+    @media (max-width: 640px) {
+      body { padding: 10px; }
+      .container { padding: 14px 12px; border-radius: 8px; }
+      h1 { font-size: 17px; }
+      .meta, .notice { font-size: 12px; }
+      table { font-size: 12px; }
+      th, td { padding: 6px 8px; }
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <h1>📊 Japan Hazard Map データ出典・基準年度一覧</h1>
-    <div class="meta">カタログ生成日時 (JST): 2026-12-31T23:15:11+09:00 ／ 収録データセット数: 20 種（総ファイル数: 45,511 件） ／ <a href="./sources.json">sources.json</a> ｜ <a href="https://japanhazardmap.github.io/">地図ビュワーへ戻る</a></div>
+    <div class="meta">カタログ生成日時 (JST): 2027-01-02T21:20:51+09:00 ／ 収録データセット数: 19 種（総ファイル数: 43,616 件） ／ <a href="./sources.json">sources.json</a> ｜ <a href="https://japanhazardmap.github.io/">地図ビュワーへ戻る</a></div>
     <div class="notice">本サイトは国土交通省（国土数値情報）・国土地理院・総務省統計局（e-Stat）等の公式オープンデータを自動パイプラインで変換・配信しています。最新の指定状況や避難指示は必ず各自治体の公式ハザードマップもご確認ください。</div>
-    <table>
-      <thead>
-        <tr>
-          <th>データセットID</th>
-          <th>データ名称</th>
-          <th>原典提供元</th>
-          <th>データ基準年度・時点</th>
-          <th style="text-align:right;">配信ファイル数</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>データセットID</th>
+            <th>データ名称</th>
+            <th>原典提供元（個別配布ページ）</th>
+            <th>データ基準年度・時点</th>
+            <th style="text-align:right;">配信ファイル数</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
         <td><code>A22</code></td>
         <td>豪雪地帯</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A22-2016.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2016年度</strong></td>
         <td style="text-align:right;">613</td>
       </tr>
 <tr>
         <td><code>A23</code></td>
         <td>特殊土壌地帯</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A23-2016.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2016年度</strong></td>
         <td style="text-align:right;">309</td>
       </tr>
 <tr>
         <td><code>A30b</code></td>
         <td>竜巻等の突風データ</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A30b.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>原典最新公開版（ビルド時取得）</strong></td>
         <td style="text-align:right;">1,858</td>
       </tr>
 <tr>
         <td><code>A31a</code></td>
         <td>洪水浸水想定区域</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報（洪水浸水想定区域） ↗</a></td>
         <td><strong>2025年度</strong></td>
-        <td style="text-align:right;">11,995</td>
+        <td style="text-align:right;">12,002</td>
       </tr>
 <tr>
         <td><code>A33</code></td>
         <td>土砂災害警戒区域</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A33-2025.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2025年度</strong></td>
         <td style="text-align:right;">1,739</td>
       </tr>
 <tr>
         <td><code>A40</code></td>
         <td>津波浸水想定</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A40-2024.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2016年度 〜 2024年度</strong></td>
         <td style="text-align:right;">744</td>
       </tr>
 <tr>
         <td><code>A46</code></td>
         <td>地すべり防止区域</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A46-2021.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報（地すべり防止区域） ↗</a></td>
         <td><strong>2021年度</strong></td>
         <td style="text-align:right;">1,151</td>
       </tr>
 <tr>
         <td><code>A47</code></td>
         <td>急傾斜地崩壊危険区域</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A47-2021.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2021年度</strong></td>
         <td style="text-align:right;">1,213</td>
       </tr>
 <tr>
         <td><code>A48</code></td>
         <td>災害危険区域</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A48-2021.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2021年度</strong></td>
-        <td style="text-align:right;">700</td>
+        <td style="text-align:right;">704</td>
       </tr>
 <tr>
         <td><code>A49</code></td>
         <td>高潮浸水想定区域</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A49-2024.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2020年度 〜 2024年度</strong></td>
         <td style="text-align:right;">308</td>
       </tr>
 <tr>
         <td><code>A51</code></td>
         <td>雨水出水（内水）浸水想定区域</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A51-2025.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2024年度 〜 2025年度</strong></td>
-        <td style="text-align:right;">54</td>
+        <td style="text-align:right;">57</td>
       </tr>
 <tr>
         <td><code>A52</code></td>
         <td>砂防指定地</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A52-2023.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2023年度</strong></td>
         <td style="text-align:right;">664</td>
       </tr>
 <tr>
         <td><code>A53</code></td>
         <td>多段階浸水想定</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A53-2025.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2023年度 〜 2025年度</strong></td>
         <td style="text-align:right;">2,061</td>
       </tr>
 <tr>
         <td><code>A54</code></td>
         <td>大規模盛土造成地</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A54-2023.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2023年度</strong></td>
-        <td style="text-align:right;">1,112</td>
+        <td style="text-align:right;">1,113</td>
       </tr>
 <tr>
         <td><code>DesignatedEmergencyEvacuationSites</code></td>
         <td>指定緊急避難場所</td>
-        <td><a href="https://gsi.go.jp" target="_blank" rel="noopener noreferrer">国土地理院</a></td>
+        <td><a href="https://hinanmap.gsi.go.jp/hinanjocp/hinanbasho/koukaidate.html" target="_blank" rel="noopener noreferrer">国土地理院（指定緊急避難場所・指定避難所データ） ↗</a></td>
         <td><strong>原典最新公開版（ビルド時取得）</strong></td>
         <td style="text-align:right;">7,412</td>
       </tr>
 <tr>
         <td><code>DesignatedEvacuationShelters</code></td>
         <td>指定避難所</td>
-        <td><a href="https://gsi.go.jp" target="_blank" rel="noopener noreferrer">国土地理院</a></td>
+        <td><a href="https://hinanmap.gsi.go.jp/hinanjocp/hinanbasho/koukaidate.html" target="_blank" rel="noopener noreferrer">国土地理院（指定緊急避難場所・指定避難所データ） ↗</a></td>
         <td><strong>原典最新公開版（ビルド時取得）</strong></td>
         <td style="text-align:right;">7,476</td>
       </tr>
 <tr>
         <td><code>MSAB_PD</code></td>
         <td>小地域（町丁・大字）ポリゴン境界データ</td>
-        <td><a href="https://e-stat.go.jp" target="_blank" rel="noopener noreferrer">総務省統計局 e-Stat（令和2年国勢調査小地域）＋ Geolonia</a></td>
+        <td><a href="https://www.e-stat.go.jp/gis/statmap-search?page=1&amp;type=2&amp;aggregateUnitForBoundary=A&amp;toukeiCode=00200521&amp;toukeiYear=2020&amp;serveyId=A002005212020&amp;coordsys=1&amp;format=shape&amp;datum=2011" target="_blank" rel="noopener noreferrer">総務省統計局 e-Stat（令和2年国勢調査小地域） ↗</a> ＋ <a href="https://geolonia.github.io/japanese-addresses/" target="_blank" rel="noopener noreferrer">Geolonia 住所データ ↗</a></td>
         <td><strong>2020年（令和2年）基準</strong></td>
         <td style="text-align:right;">1,892</td>
       </tr>
 <tr>
         <td><code>N10</code></td>
         <td>緊急輸送道路</td>
-        <td><a href="https://mlit.go.jp" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報</a></td>
+        <td><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N10-2024.html" target="_blank" rel="noopener noreferrer">国土交通省 国土数値情報 ↗</a></td>
         <td><strong>2024年度</strong></td>
         <td style="text-align:right;">1,866</td>
       </tr>
 <tr>
-        <td><code>NaturalDisasterMonument</code></td>
-        <td>自然災害伝承碑</td>
-        <td><a href="https://gsi.go.jp" target="_blank" rel="noopener noreferrer">国土地理院 / 公開GISオープンデータ</a></td>
-        <td><strong>原典最新公開版（ビルド時取得）</strong></td>
-        <td style="text-align:right;">1,476</td>
-      </tr>
-<tr>
         <td><code>VolcanicEvacuationRelatedFacilities</code></td>
         <td>火山避難関連施設</td>
-        <td><a href="https://gsi.go.jp" target="_blank" rel="noopener noreferrer">国土地理院</a></td>
+        <td><a href="https://www.gsi.go.jp/bousaichiri/kazan-bousai-shisetsu.html" target="_blank" rel="noopener noreferrer">国土地理院（火山避難関連施設データ） ↗</a></td>
         <td><strong>原典最新公開版（ビルド時取得）</strong></td>
-        <td style="text-align:right;">868</td>
+        <td style="text-align:right;">434</td>
       </tr>
-      </tbody>
-    </table>
+        </tbody>
+      </table>
+    </div>
+    <div class="footer">
+      &copy; <a href="https://orcid.org/0009-0002-9565-6127" target="_blank" rel="noopener noreferrer">Kenta Tanaka (Kentakure)</a> / <a href="https://x.com/JapanHazardMap" target="_blank" rel="noopener noreferrer">Japan Hazard Map Initiative</a>
+    </div>
   </div>
 </body>
 </html>

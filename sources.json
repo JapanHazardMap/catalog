@@ -1,29 +1,29 @@
 {
   "version": 1,
-  "generatedAtJST": "2026-12-31T23:15:11+09:00",
+  "generatedAtJST": "2027-01-02T21:20:51+09:00",
   "webSiteRoot": "https://japanhazardmap.github.io",
   "updatePolicy": "本サイトは国土交通省（国土数値情報）・国土地理院・総務省統計局（e-Stat）等の公式オープンデータを自動パイプラインで変換・配信しています。最新の指定状況や避難指示は必ず各自治体の公式ハザードマップもご確認ください。",
-  "datasetCount": 20,
-  "totalFiles": 45511,
+  "datasetCount": 19,
+  "totalFiles": 43616,
   "datasets": [
     {
       "datasetId": "A22",
       "titleJa": "豪雪地帯",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A22-2016.html",
       "dataVintage": "2016年度",
       "periods": [
         "2016年度"
       ],
       "fileCount": 613,
-      "totalBytes": 336923305,
-      "latestBuiltAt": "2026-12-12T06:48:08.000Z"
+      "totalBytes": 335320780,
+      "latestBuiltAt": "2026-12-25T11:40:26.000Z"
     },
     {
       "datasetId": "A23",
       "titleJa": "特殊土壌地帯",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A23-2016.html",
       "dataVintage": "2016年度",
       "periods": [
         "2016年度"
@@ -36,7 +36,7 @@
       "datasetId": "A30b",
       "titleJa": "竜巻等の突風データ",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A30b.html",
       "dataVintage": "原典最新公開版（ビルド時取得）",
       "periods": [],
       "fileCount": 1858,
@@ -46,34 +46,34 @@
     {
       "datasetId": "A31a",
       "titleJa": "洪水浸水想定区域",
-      "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "agency": "国土交通省 国土数値情報（洪水浸水想定区域）",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html",
       "dataVintage": "2025年度",
       "periods": [
         "2025年度"
       ],
-      "fileCount": 11995,
-      "totalBytes": 5304477568,
-      "latestBuiltAt": "2026-12-25T03:13:50.000Z"
+      "fileCount": 12002,
+      "totalBytes": 5304673632,
+      "latestBuiltAt": "2027-01-01T04:03:30.005Z"
     },
     {
       "datasetId": "A33",
       "titleJa": "土砂災害警戒区域",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A33-2025.html",
       "dataVintage": "2025年度",
       "periods": [
         "2025年度"
       ],
       "fileCount": 1739,
-      "totalBytes": 745170861,
-      "latestBuiltAt": "2026-12-11T11:18:02.000Z"
+      "totalBytes": 737447770,
+      "latestBuiltAt": "2027-01-01T07:52:41.000Z"
     },
     {
       "datasetId": "A40",
       "titleJa": "津波浸水想定",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A40-2024.html",
       "dataVintage": "2016年度 〜 2024年度",
       "periods": [
         "2016年度",
@@ -92,21 +92,21 @@
     {
       "datasetId": "A46",
       "titleJa": "地すべり防止区域",
-      "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "agency": "国土交通省 国土数値情報（地すべり防止区域）",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A46-2021.html",
       "dataVintage": "2021年度",
       "periods": [
         "2021年度"
       ],
       "fileCount": 1151,
-      "totalBytes": 44277261,
-      "latestBuiltAt": "2026-12-12T12:27:44.000Z"
+      "totalBytes": 44277197,
+      "latestBuiltAt": "2027-01-01T08:23:05.000Z"
     },
     {
       "datasetId": "A47",
       "titleJa": "急傾斜地崩壊危険区域",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A47-2021.html",
       "dataVintage": "2021年度",
       "periods": [
         "2021年度"
@@ -119,20 +119,20 @@
       "datasetId": "A48",
       "titleJa": "災害危険区域",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A48-2021.html",
       "dataVintage": "2021年度",
       "periods": [
         "2021年度"
       ],
-      "fileCount": 700,
-      "totalBytes": 47979516,
-      "latestBuiltAt": "2026-12-12T14:15:30.000Z"
+      "fileCount": 704,
+      "totalBytes": 47990866,
+      "latestBuiltAt": "2027-01-01T08:25:38.000Z"
     },
     {
       "datasetId": "A49",
       "titleJa": "高潮浸水想定区域",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A49-2024.html",
       "dataVintage": "2020年度 〜 2024年度",
       "periods": [
         "2020年度",
@@ -149,34 +149,34 @@
       "datasetId": "A51",
       "titleJa": "雨水出水（内水）浸水想定区域",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A51-2025.html",
       "dataVintage": "2024年度 〜 2025年度",
       "periods": [
         "2024年度",
         "2025年度"
       ],
-      "fileCount": 54,
-      "totalBytes": 18696665,
-      "latestBuiltAt": "2026-12-12T16:49:38.000Z"
+      "fileCount": 57,
+      "totalBytes": 21463063,
+      "latestBuiltAt": "2027-01-01T08:27:38.000Z"
     },
     {
       "datasetId": "A52",
       "titleJa": "砂防指定地",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A52-2023.html",
       "dataVintage": "2023年度",
       "periods": [
         "2023年度"
       ],
       "fileCount": 664,
-      "totalBytes": 104090879,
-      "latestBuiltAt": "2026-12-12T17:46:52.000Z"
+      "totalBytes": 104090966,
+      "latestBuiltAt": "2027-01-01T08:30:05.000Z"
     },
     {
       "datasetId": "A53",
       "titleJa": "多段階浸水想定",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A53-2025.html",
       "dataVintage": "2023年度 〜 2025年度",
       "periods": [
         "2023年度",
@@ -191,20 +191,20 @@
       "datasetId": "A54",
       "titleJa": "大規模盛土造成地",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A54-2023.html",
       "dataVintage": "2023年度",
       "periods": [
         "2023年度"
       ],
-      "fileCount": 1112,
-      "totalBytes": 86671338,
-      "latestBuiltAt": "2026-12-12T18:23:08.000Z"
+      "fileCount": 1113,
+      "totalBytes": 86588221,
+      "latestBuiltAt": "2027-01-02T01:37:32.000Z"
     },
     {
       "datasetId": "DesignatedEmergencyEvacuationSites",
       "titleJa": "指定緊急避難場所",
-      "agency": "国土地理院",
-      "sourceUrl": "https://gsi.go.jp",
+      "agency": "国土地理院（指定緊急避難場所・指定避難所データ）",
+      "sourceUrl": "https://hinanmap.gsi.go.jp/hinanjocp/hinanbasho/koukaidate.html",
       "dataVintage": "原典最新公開版（ビルド時取得）",
       "periods": [],
       "fileCount": 7412,
@@ -214,8 +214,8 @@
     {
       "datasetId": "DesignatedEvacuationShelters",
       "titleJa": "指定避難所",
-      "agency": "国土地理院",
-      "sourceUrl": "https://gsi.go.jp",
+      "agency": "国土地理院（指定緊急避難場所・指定避難所データ）",
+      "sourceUrl": "https://hinanmap.gsi.go.jp/hinanjocp/hinanbasho/koukaidate.html",
       "dataVintage": "原典最新公開版（ビルド時取得）",
       "periods": [],
       "fileCount": 7476,
@@ -225,8 +225,14 @@
     {
       "datasetId": "MSAB_PD",
       "titleJa": "小地域（町丁・大字）ポリゴン境界データ",
-      "agency": "総務省統計局 e-Stat（令和2年国勢調査小地域）＋ Geolonia",
-      "sourceUrl": "https://e-stat.go.jp",
+      "agency": "総務省統計局 e-Stat（令和2年国勢調査小地域）",
+      "sourceUrl": "https://www.e-stat.go.jp/gis/statmap-search?page=1&type=2&aggregateUnitForBoundary=A&toukeiCode=00200521&toukeiYear=2020&serveyId=A002005212020&coordsys=1&format=shape&datum=2011",
+      "subLinks": [
+        {
+          "label": "Geolonia 住所データ",
+          "url": "https://geolonia.github.io/japanese-addresses/"
+        }
+      ],
       "dataVintage": "2020年（令和2年）基準",
       "periods": [
         "2020年（令和2年）基準"
@@ -239,7 +245,7 @@
       "datasetId": "N10",
       "titleJa": "緊急輸送道路",
       "agency": "国土交通省 国土数値情報",
-      "sourceUrl": "https://mlit.go.jp",
+      "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N10-2024.html",
       "dataVintage": "2024年度",
       "periods": [
         "2024年度"
@@ -249,25 +255,14 @@
       "latestBuiltAt": "2026-12-11T12:41:56.000Z"
     },
     {
-      "datasetId": "NaturalDisasterMonument",
-      "titleJa": "自然災害伝承碑",
-      "agency": "国土地理院 / 公開GISオープンデータ",
-      "sourceUrl": "https://gsi.go.jp",
-      "dataVintage": "原典最新公開版（ビルド時取得）",
-      "periods": [],
-      "fileCount": 1476,
-      "totalBytes": 41760305,
-      "latestBuiltAt": "2026-12-09T13:43:10.000Z"
-    },
-    {
       "datasetId": "VolcanicEvacuationRelatedFacilities",
       "titleJa": "火山避難関連施設",
-      "agency": "国土地理院",
-      "sourceUrl": "https://gsi.go.jp",
+      "agency": "国土地理院（火山避難関連施設データ）",
+      "sourceUrl": "https://www.gsi.go.jp/bousaichiri/kazan-bousai-shisetsu.html",
       "dataVintage": "原典最新公開版（ビルド時取得）",
       "periods": [],
-      "fileCount": 868,
-      "totalBytes": 48418890,
+      "fileCount": 434,
+      "totalBytes": 24209445,
       "latestBuiltAt": "2026-12-09T15:03:38.000Z"
     }
   ]
