@@ -160,6 +160,26 @@
     "updatedAt": "2026-12-09T12:08:08.000Z"
   },
   {
+    "id": "jshis_raw_pmtiles_p1/AF01_24_00_26202",
+    "name": "[jshis] AF01_24_00_26202",
+    "titleJa": "jshis",
+    "type": "pmtiles",
+    "url": "/jshis_raw_pmtiles_p1/jshis/full/26/AF01_24_00_26202.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/jshis_raw_pmtiles_p1/jshis/full/26/AF01_24_00_26202.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "jshis_raw_pmtiles_p1",
+    "pipelineId": "jshis",
+    "datasetId": "jshis",
+    "category": "full",
+    "regionCode": "26",
+    "fileName": "AF01_24_00_26202.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "26202",
+    "sizeBytes": 632118,
+    "updatedAt": "2027-01-02T13:43:56.000Z"
+  },
+  {
     "id": "ksj_raw_pmtiles/A48_21_26_26202",
     "name": "[A48] A48_21_26_26202",
     "titleJa": "A48",

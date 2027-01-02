@@ -200,6 +200,26 @@
     "updatedAt": "2026-12-09T13:41:36.000Z"
   },
   {
+    "id": "jshis_raw_pmtiles_p1/AF01_24_00_03402",
+    "name": "[jshis] AF01_24_00_03402",
+    "titleJa": "jshis",
+    "type": "pmtiles",
+    "url": "/jshis_raw_pmtiles_p1/jshis/full/03/AF01_24_00_03402.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/jshis_raw_pmtiles_p1/jshis/full/03/AF01_24_00_03402.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "jshis_raw_pmtiles_p1",
+    "pipelineId": "jshis",
+    "datasetId": "jshis",
+    "category": "full",
+    "regionCode": "03",
+    "fileName": "AF01_24_00_03402.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "03402",
+    "sizeBytes": 29273,
+    "updatedAt": "2027-01-02T13:49:23.000Z"
+  },
+  {
     "id": "ksj_raw_pmtiles/A52_23_03Polygon_03402",
     "name": "[A52] A52_23_03Polygon_03402",
     "titleJa": "A52",

@@ -200,6 +200,26 @@
     "updatedAt": "2026-12-09T13:41:28.000Z"
   },
   {
+    "id": "jshis_raw_pmtiles_p1/AF01_24_00_15213",
+    "name": "[jshis] AF01_24_00_15213",
+    "titleJa": "jshis",
+    "type": "pmtiles",
+    "url": "/jshis_raw_pmtiles_p1/jshis/full/15/AF01_24_00_15213.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/jshis_raw_pmtiles_p1/jshis/full/15/AF01_24_00_15213.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "jshis_raw_pmtiles_p1",
+    "pipelineId": "jshis",
+    "datasetId": "jshis",
+    "category": "full",
+    "regionCode": "15",
+    "fileName": "AF01_24_00_15213.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "15213",
+    "sizeBytes": 70919,
+    "updatedAt": "2027-01-02T13:48:26.000Z"
+  },
+  {
     "id": "ksj_raw_pmtiles/AppearancePoint_Gust_15213",
     "name": "[A30b] AppearancePoint_Gust_15213",
     "titleJa": "A30b",

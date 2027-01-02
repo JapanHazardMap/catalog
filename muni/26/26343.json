@@ -200,6 +200,26 @@
     "updatedAt": "2026-12-09T12:08:16.000Z"
   },
   {
+    "id": "jshis_raw_pmtiles_p1/AF02_24_00_26343",
+    "name": "[jshis] AF02_24_00_26343",
+    "titleJa": "jshis",
+    "type": "pmtiles",
+    "url": "/jshis_raw_pmtiles_p1/jshis/full/26/AF02_24_00_26343.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/jshis_raw_pmtiles_p1/jshis/full/26/AF02_24_00_26343.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "jshis_raw_pmtiles_p1",
+    "pipelineId": "jshis",
+    "datasetId": "jshis",
+    "category": "full",
+    "regionCode": "26",
+    "fileName": "AF02_24_00_26343.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "26343",
+    "sizeBytes": 80331,
+    "updatedAt": "2027-01-02T14:31:03.000Z"
+  },
+  {
     "id": "ksj_raw_pmtiles_A31a_kansai_north/A31a_10_25_86_10_26343",
     "name": "[A31a] A31a_10_25_86_10_26343",
     "titleJa": "A31a",

@@ -160,6 +160,26 @@
     "updatedAt": "2026-12-09T11:07:16.000Z"
   },
   {
+    "id": "jshis_raw_pmtiles_p1/AF01_24_00_07303",
+    "name": "[jshis] AF01_24_00_07303",
+    "titleJa": "jshis",
+    "type": "pmtiles",
+    "url": "/jshis_raw_pmtiles_p1/jshis/full/07/AF01_24_00_07303.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/jshis_raw_pmtiles_p1/jshis/full/07/AF01_24_00_07303.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "jshis_raw_pmtiles_p1",
+    "pipelineId": "jshis",
+    "datasetId": "jshis",
+    "category": "full",
+    "regionCode": "07",
+    "fileName": "AF01_24_00_07303.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "07303",
+    "sizeBytes": 84775,
+    "updatedAt": "2027-01-02T13:47:08.000Z"
+  },
+  {
     "id": "ksj_raw_pmtiles_A31a_tohoku_south/A31a_10_25_07_10_07303",
     "name": "[A31a] A31a_10_25_07_10_07303",
     "titleJa": "A31a",

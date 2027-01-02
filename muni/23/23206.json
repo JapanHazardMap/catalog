@@ -160,6 +160,26 @@
     "updatedAt": "2026-12-09T11:59:00.000Z"
   },
   {
+    "id": "jshis_raw_pmtiles_p1/AF01_24_00_23206",
+    "name": "[jshis] AF01_24_00_23206",
+    "titleJa": "jshis",
+    "type": "pmtiles",
+    "url": "/jshis_raw_pmtiles_p1/jshis/full/23/AF01_24_00_23206.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/jshis_raw_pmtiles_p1/jshis/full/23/AF01_24_00_23206.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "jshis_raw_pmtiles_p1",
+    "pipelineId": "jshis",
+    "datasetId": "jshis",
+    "category": "full",
+    "regionCode": "23",
+    "fileName": "AF01_24_00_23206.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "23206",
+    "sizeBytes": 12602,
+    "updatedAt": "2027-01-02T13:49:44.000Z"
+  },
+  {
     "id": "ksj_raw_pmtiles/DisappearancePoint_Gust_23206",
     "name": "[A30b] DisappearancePoint_Gust_23206",
     "titleJa": "A30b",
