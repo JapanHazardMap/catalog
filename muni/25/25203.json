@@ -276,8 +276,8 @@
     "fileName": "A48_21_25_25203.pmtiles",
     "isMerged": false,
     "municipalityCode": "25203",
-    "sizeBytes": 27424,
-    "updatedAt": "2026-12-12T13:54:36.000Z"
+    "sizeBytes": 27413,
+    "updatedAt": "2027-01-01T08:25:26.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A52_23_25Polygon_25203",
@@ -441,8 +441,8 @@
     "fileName": "A33_25_25Polygon_25203.pmtiles",
     "isMerged": false,
     "municipalityCode": "25203",
-    "sizeBytes": 927598,
-    "updatedAt": "2026-12-11T09:45:08.000Z"
+    "sizeBytes": 927594,
+    "updatedAt": "2027-01-01T06:28:43.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_25_25203",

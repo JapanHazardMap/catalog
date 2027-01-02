@@ -456,8 +456,8 @@
     "fileName": "A54_23_32_32203.pmtiles",
     "isMerged": false,
     "municipalityCode": "32203",
-    "sizeBytes": 150535,
-    "updatedAt": "2026-12-12T18:12:56.000Z"
+    "sizeBytes": 150534,
+    "updatedAt": "2027-01-02T01:29:06.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_32_32203",
@@ -706,8 +706,8 @@
     "fileName": "A33_25_32Polygon_32203.pmtiles",
     "isMerged": false,
     "municipalityCode": "32203",
-    "sizeBytes": 2682202,
-    "updatedAt": "2026-12-11T10:09:48.000Z"
+    "sizeBytes": 2485076,
+    "updatedAt": "2027-01-01T06:50:05.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_24_32_32203",

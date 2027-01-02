@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "01215",
     "sizeBytes": 28360,
-    "updatedAt": "2026-12-12T11:11:54.000Z"
+    "updatedAt": "2027-01-01T08:15:58.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_01_01215",
@@ -196,8 +196,8 @@
     "fileName": "A46_c_21_01_01215.pmtiles",
     "isMerged": false,
     "municipalityCode": "01215",
-    "sizeBytes": 35189,
-    "updatedAt": "2026-12-12T11:12:40.000Z"
+    "sizeBytes": 35188,
+    "updatedAt": "2027-01-01T08:16:33.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_01_01215",
@@ -467,8 +467,8 @@
     "fileName": "A33_25_01Polygon_01215.pmtiles",
     "isMerged": false,
     "municipalityCode": "01215",
-    "sizeBytes": 107262,
-    "updatedAt": "2026-12-11T08:31:14.000Z"
+    "sizeBytes": 107260,
+    "updatedAt": "2027-01-01T05:22:19.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_23_050_01215",

@@ -196,8 +196,8 @@
     "fileName": "A46_a_21_31_31401.pmtiles",
     "isMerged": false,
     "municipalityCode": "31401",
-    "sizeBytes": 20703,
-    "updatedAt": "2026-12-12T12:03:00.000Z"
+    "sizeBytes": 20702,
+    "updatedAt": "2027-01-01T08:21:52.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_31_31401",
@@ -217,7 +217,7 @@
     "isMerged": false,
     "municipalityCode": "31401",
     "sizeBytes": 16113,
-    "updatedAt": "2026-12-12T12:03:28.000Z"
+    "updatedAt": "2027-01-01T08:22:14.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_31_31401",
@@ -401,8 +401,8 @@
     "fileName": "A33_25_31Polygon_31401.pmtiles",
     "isMerged": false,
     "municipalityCode": "31401",
-    "sizeBytes": 820934,
-    "updatedAt": "2026-12-11T10:04:32.000Z"
+    "sizeBytes": 820944,
+    "updatedAt": "2027-01-01T06:46:20.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_31_31401",

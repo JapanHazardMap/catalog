@@ -336,8 +336,8 @@
     "fileName": "A54_23_43_43104.pmtiles",
     "isMerged": false,
     "municipalityCode": "43104",
-    "sizeBytes": 30568,
-    "updatedAt": "2026-12-12T18:20:32.000Z"
+    "sizeBytes": 30569,
+    "updatedAt": "2027-01-02T01:35:27.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_south/A31a_10_25_43_10_43104",
@@ -588,7 +588,7 @@
     "isMerged": false,
     "municipalityCode": "43104",
     "sizeBytes": 138819,
-    "updatedAt": "2026-12-11T11:02:34.000Z"
+    "updatedAt": "2027-01-01T07:37:42.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_22_43_43104",

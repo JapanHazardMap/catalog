@@ -336,8 +336,8 @@
     "fileName": "A54_23_17_17463.pmtiles",
     "isMerged": false,
     "municipalityCode": "17463",
-    "sizeBytes": 22839,
-    "updatedAt": "2026-12-12T18:01:48.000Z"
+    "sizeBytes": 22840,
+    "updatedAt": "2027-01-02T01:19:55.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_17_17463",
@@ -503,7 +503,7 @@
     "isMerged": false,
     "municipalityCode": "17463",
     "sizeBytes": 821863,
-    "updatedAt": "2026-12-11T09:16:18.000Z"
+    "updatedAt": "2027-01-01T06:02:30.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_17_17_17463",

@@ -256,8 +256,8 @@
     "fileName": "A22_16_15_15101.pmtiles",
     "isMerged": false,
     "municipalityCode": "15101",
-    "sizeBytes": 650913,
-    "updatedAt": "2026-12-12T06:20:04.000Z"
+    "sizeBytes": 600700,
+    "updatedAt": "2026-12-25T11:35:36.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_hokuriku/A31a_10_25_15_10_15101",
@@ -423,8 +423,8 @@
     "fileName": "A33_25_15Polygon_15101.pmtiles",
     "isMerged": false,
     "municipalityCode": "15101",
-    "sizeBytes": 51239,
-    "updatedAt": "2026-12-11T09:12:52.000Z"
+    "sizeBytes": 51238,
+    "updatedAt": "2027-01-01T05:58:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_17_15_15101",

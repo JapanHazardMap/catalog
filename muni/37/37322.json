@@ -216,8 +216,8 @@
     "fileName": "A54_23_37_37322.pmtiles",
     "isMerged": false,
     "municipalityCode": "37322",
-    "sizeBytes": 18043,
-    "updatedAt": "2026-12-12T18:15:38.000Z"
+    "sizeBytes": 18044,
+    "updatedAt": "2027-01-02T01:31:23.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_37Polygon_37322",
@@ -237,7 +237,7 @@
     "isMerged": false,
     "municipalityCode": "37322",
     "sizeBytes": 316317,
-    "updatedAt": "2026-12-11T10:34:32.000Z"
+    "updatedAt": "2027-01-01T07:13:14.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_37_37322",

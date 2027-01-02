@@ -197,7 +197,7 @@
     "isMerged": false,
     "municipalityCode": "20361",
     "sizeBytes": 93797,
-    "updatedAt": "2026-12-12T17:12:12.000Z"
+    "updatedAt": "2027-01-01T08:29:57.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_koshinetsu/A31a_20_25_20_10_20361",
@@ -300,8 +300,8 @@
     "fileName": "A33_25_20Polygon_20361.pmtiles",
     "isMerged": false,
     "municipalityCode": "20361",
-    "sizeBytes": 344171,
-    "updatedAt": "2026-12-11T09:26:34.000Z"
+    "sizeBytes": 344173,
+    "updatedAt": "2027-01-01T06:10:23.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_20_20361",

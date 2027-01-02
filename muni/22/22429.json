@@ -257,7 +257,7 @@
     "isMerged": false,
     "municipalityCode": "22429",
     "sizeBytes": 35746,
-    "updatedAt": "2026-12-12T11:51:52.000Z"
+    "updatedAt": "2027-01-01T08:21:10.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_22_22429",
@@ -482,8 +482,8 @@
     "fileName": "A33_25_22Polygon_22429.pmtiles",
     "isMerged": false,
     "municipalityCode": "22429",
-    "sizeBytes": 350727,
-    "updatedAt": "2026-12-11T09:36:20.000Z"
+    "sizeBytes": 350729,
+    "updatedAt": "2027-01-01T06:19:53.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_22_22429",

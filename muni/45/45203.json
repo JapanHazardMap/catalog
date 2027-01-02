@@ -416,8 +416,8 @@
     "fileName": "A54_23_45_45203.pmtiles",
     "isMerged": false,
     "municipalityCode": "45203",
-    "sizeBytes": 100047,
-    "updatedAt": "2026-12-12T18:21:46.000Z"
+    "sizeBytes": 100046,
+    "updatedAt": "2027-01-02T01:36:28.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_south/A31a_10_25_45_10_45203",
@@ -646,8 +646,8 @@
     "fileName": "A33_25_45Polygon_45203.pmtiles",
     "isMerged": false,
     "municipalityCode": "45203",
-    "sizeBytes": 1977652,
-    "updatedAt": "2026-12-11T11:09:04.000Z"
+    "sizeBytes": 1977633,
+    "updatedAt": "2027-01-01T07:44:04.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_23_45_45203",

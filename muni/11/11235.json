@@ -256,8 +256,8 @@
     "fileName": "A51_24_11201_11235.pmtiles",
     "isMerged": false,
     "municipalityCode": "11235",
-    "sizeBytes": 3368,
-    "updatedAt": "2026-12-12T16:25:46.000Z"
+    "sizeBytes": 3366,
+    "updatedAt": "2027-01-01T08:27:38.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A54_23_11_11235",
@@ -277,7 +277,7 @@
     "isMerged": false,
     "municipalityCode": "11235",
     "sizeBytes": 20154,
-    "updatedAt": "2026-12-12T17:56:00.000Z"
+    "updatedAt": "2027-01-02T01:14:45.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_10_25_83_10_11235",
@@ -401,8 +401,8 @@
     "fileName": "A33_25_11Polygon_11235.pmtiles",
     "isMerged": false,
     "municipalityCode": "11235",
-    "sizeBytes": 29655,
-    "updatedAt": "2026-12-11T08:54:02.000Z"
+    "sizeBytes": 29656,
+    "updatedAt": "2027-01-01T05:42:41.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_11_11235",

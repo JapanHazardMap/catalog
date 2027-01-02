@@ -217,7 +217,7 @@
     "isMerged": false,
     "municipalityCode": "14117",
     "sizeBytes": 369808,
-    "updatedAt": "2026-12-12T18:00:32.000Z"
+    "updatedAt": "2027-01-02T01:18:30.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_10_25_14_10_14117",
@@ -341,8 +341,8 @@
     "fileName": "A33_25_14Polygon_14117.pmtiles",
     "isMerged": false,
     "municipalityCode": "14117",
-    "sizeBytes": 333999,
-    "updatedAt": "2026-12-11T09:08:20.000Z"
+    "sizeBytes": 333981,
+    "updatedAt": "2027-01-01T05:54:08.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_14_14117",

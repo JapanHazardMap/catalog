@@ -356,8 +356,8 @@
     "fileName": "A54_23_09_09343.pmtiles",
     "isMerged": false,
     "municipalityCode": "09343",
-    "sizeBytes": 40782,
-    "updatedAt": "2026-12-12T17:54:42.000Z"
+    "sizeBytes": 40802,
+    "updatedAt": "2027-01-02T01:13:43.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_north/A31a_10_25_09_10_09343",
@@ -628,8 +628,8 @@
     "fileName": "A33_25_09Polygon_09343.pmtiles",
     "isMerged": false,
     "municipalityCode": "09343",
-    "sizeBytes": 1115166,
-    "updatedAt": "2026-12-11T08:49:52.000Z"
+    "sizeBytes": 1115163,
+    "updatedAt": "2027-01-01T05:38:43.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_010_09343",

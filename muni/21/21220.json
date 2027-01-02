@@ -397,7 +397,7 @@
     "isMerged": false,
     "municipalityCode": "21220",
     "sizeBytes": 21817,
-    "updatedAt": "2026-12-12T18:03:50.000Z"
+    "updatedAt": "2027-01-02T01:21:31.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_21_21220",
@@ -541,8 +541,8 @@
     "fileName": "A33_25_21Polygon_21220.pmtiles",
     "isMerged": false,
     "municipalityCode": "21220",
-    "sizeBytes": 1587329,
-    "updatedAt": "2026-12-11T09:31:04.000Z"
+    "sizeBytes": 1587323,
+    "updatedAt": "2027-01-01T06:14:53.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_21_21220",

@@ -336,8 +336,8 @@
     "fileName": "A54_23_28_28101.pmtiles",
     "isMerged": false,
     "municipalityCode": "28101",
-    "sizeBytes": 63604,
-    "updatedAt": "2026-12-12T18:10:38.000Z"
+    "sizeBytes": 63605,
+    "updatedAt": "2027-01-02T01:27:06.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kansai_north/A31a_10_25_28_10_28101",
@@ -419,8 +419,8 @@
     "fileName": "A33_25_28Polygon_28101.pmtiles",
     "isMerged": false,
     "municipalityCode": "28101",
-    "sizeBytes": 213086,
-    "updatedAt": "2026-12-11T09:55:32.000Z"
+    "sizeBytes": 213083,
+    "updatedAt": "2027-01-01T06:37:26.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_28_28101",

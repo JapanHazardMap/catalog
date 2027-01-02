@@ -176,8 +176,8 @@
     "fileName": "A46_a_21_01_01222.pmtiles",
     "isMerged": false,
     "municipalityCode": "01222",
-    "sizeBytes": 12323,
-    "updatedAt": "2026-12-12T11:11:54.000Z"
+    "sizeBytes": 12325,
+    "updatedAt": "2027-01-01T08:15:58.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_01_01222",
@@ -197,7 +197,7 @@
     "isMerged": false,
     "municipalityCode": "01222",
     "sizeBytes": 47064,
-    "updatedAt": "2026-12-12T11:12:38.000Z"
+    "updatedAt": "2027-01-01T08:16:33.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_01_01222",
@@ -424,8 +424,8 @@
     "fileName": "A33_25_01Polygon_01222.pmtiles",
     "isMerged": false,
     "municipalityCode": "01222",
-    "sizeBytes": 210937,
-    "updatedAt": "2026-12-11T08:30:54.000Z"
+    "sizeBytes": 210936,
+    "updatedAt": "2027-01-01T05:22:01.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_23_010_01222",

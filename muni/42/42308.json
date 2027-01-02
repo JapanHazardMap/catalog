@@ -236,8 +236,8 @@
     "fileName": "A54_23_42_42308.pmtiles",
     "isMerged": false,
     "municipalityCode": "42308",
-    "sizeBytes": 39996,
-    "updatedAt": "2026-12-12T18:19:48.000Z"
+    "sizeBytes": 38202,
+    "updatedAt": "2027-01-02T01:34:49.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_10_25_42_10_42308",
@@ -340,8 +340,8 @@
     "fileName": "A33_25_42Polygon_42308.pmtiles",
     "isMerged": false,
     "municipalityCode": "42308",
-    "sizeBytes": 397149,
-    "updatedAt": "2026-12-11T10:57:16.000Z"
+    "sizeBytes": 397141,
+    "updatedAt": "2027-01-01T07:33:02.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_42_42308",

@@ -297,7 +297,7 @@
     "isMerged": false,
     "municipalityCode": "44341",
     "sizeBytes": 8682,
-    "updatedAt": "2026-12-12T18:21:18.000Z"
+    "updatedAt": "2027-01-02T01:36:06.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_20_25_44_10_44341",
@@ -400,8 +400,8 @@
     "fileName": "A33_25_44Polygon_44341.pmtiles",
     "isMerged": false,
     "municipalityCode": "44341",
-    "sizeBytes": 178415,
-    "updatedAt": "2026-12-11T11:06:34.000Z"
+    "sizeBytes": 178418,
+    "updatedAt": "2027-01-01T07:41:45.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_44_44341",

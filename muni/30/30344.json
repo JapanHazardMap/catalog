@@ -217,7 +217,7 @@
     "isMerged": false,
     "municipalityCode": "30344",
     "sizeBytes": 10021,
-    "updatedAt": "2026-12-12T18:12:08.000Z"
+    "updatedAt": "2027-01-02T01:28:26.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_30Polygon_30344",
@@ -236,8 +236,8 @@
     "fileName": "A33_25_30Polygon_30344.pmtiles",
     "isMerged": false,
     "municipalityCode": "30344",
-    "sizeBytes": 468680,
-    "updatedAt": "2026-12-11T10:02:46.000Z"
+    "sizeBytes": 468693,
+    "updatedAt": "2027-01-01T06:44:03.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_30_30344",

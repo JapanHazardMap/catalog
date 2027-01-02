@@ -217,7 +217,7 @@
     "isMerged": false,
     "municipalityCode": "13208",
     "sizeBytes": 10047,
-    "updatedAt": "2026-12-12T17:58:18.000Z"
+    "updatedAt": "2027-01-02T01:16:43.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_10_25_13_10_13208",
@@ -425,8 +425,8 @@
     "fileName": "A33_25_13Polygon_13208.pmtiles",
     "isMerged": false,
     "municipalityCode": "13208",
-    "sizeBytes": 53605,
-    "updatedAt": "2026-12-11T09:02:20.000Z"
+    "sizeBytes": 53600,
+    "updatedAt": "2027-01-01T05:49:43.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_030_13208",

@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "01398",
     "sizeBytes": 17386,
-    "updatedAt": "2026-12-12T11:11:56.000Z"
+    "updatedAt": "2027-01-01T08:15:59.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_01_01398",
@@ -342,8 +342,8 @@
     "fileName": "A33_25_01Polygon_01398.pmtiles",
     "isMerged": false,
     "municipalityCode": "01398",
-    "sizeBytes": 84181,
-    "updatedAt": "2026-12-11T08:31:14.000Z"
+    "sizeBytes": 84180,
+    "updatedAt": "2027-01-01T05:22:20.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_01_01398",

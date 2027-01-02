@@ -277,7 +277,7 @@
     "isMerged": false,
     "municipalityCode": "32525",
     "sizeBytes": 10899,
-    "updatedAt": "2026-12-12T18:12:58.000Z"
+    "updatedAt": "2027-01-02T01:29:08.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_32Polygon_32525",
@@ -296,8 +296,8 @@
     "fileName": "A33_25_32Polygon_32525.pmtiles",
     "isMerged": false,
     "municipalityCode": "32525",
-    "sizeBytes": 148551,
-    "updatedAt": "2026-12-11T10:10:28.000Z"
+    "sizeBytes": 148556,
+    "updatedAt": "2027-01-01T06:50:49.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_24_32_32525",

@@ -337,7 +337,7 @@
     "isMerged": false,
     "municipalityCode": "09205",
     "sizeBytes": 75844,
-    "updatedAt": "2026-12-12T17:54:42.000Z"
+    "updatedAt": "2027-01-02T01:13:42.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_09_09205",
@@ -523,8 +523,8 @@
     "fileName": "A33_25_09Polygon_09205.pmtiles",
     "isMerged": false,
     "municipalityCode": "09205",
-    "sizeBytes": 1296464,
-    "updatedAt": "2026-12-11T08:49:48.000Z"
+    "sizeBytes": 1296463,
+    "updatedAt": "2027-01-01T05:38:40.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_09_09205",

@@ -216,8 +216,8 @@
     "fileName": "A54_23_11_11348.pmtiles",
     "isMerged": false,
     "municipalityCode": "11348",
-    "sizeBytes": 55256,
-    "updatedAt": "2026-12-12T17:55:54.000Z"
+    "sizeBytes": 55255,
+    "updatedAt": "2027-01-02T01:14:42.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_10_25_11_10_11348",
@@ -446,8 +446,8 @@
     "fileName": "A33_25_11Polygon_11348.pmtiles",
     "isMerged": false,
     "municipalityCode": "11348",
-    "sizeBytes": 34044,
-    "updatedAt": "2026-12-11T08:54:02.000Z"
+    "sizeBytes": 34047,
+    "updatedAt": "2027-01-01T05:42:41.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_11_11348",

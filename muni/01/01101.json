@@ -237,7 +237,7 @@
     "isMerged": false,
     "municipalityCode": "01101",
     "sizeBytes": 17161,
-    "updatedAt": "2026-12-12T17:50:22.000Z"
+    "updatedAt": "2027-01-02T01:10:04.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_01_01101",
@@ -486,8 +486,8 @@
     "fileName": "A33_25_01Polygon_01101.pmtiles",
     "isMerged": false,
     "municipalityCode": "01101",
-    "sizeBytes": 315182,
-    "updatedAt": "2026-12-11T08:30:42.000Z"
+    "sizeBytes": 315180,
+    "updatedAt": "2027-01-01T05:21:50.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_23_050_01101",

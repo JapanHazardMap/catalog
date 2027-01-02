@@ -176,8 +176,8 @@
     "fileName": "A48_21_01_01512.pmtiles",
     "isMerged": false,
     "municipalityCode": "01512",
-    "sizeBytes": 19659,
-    "updatedAt": "2026-12-12T13:28:06.000Z"
+    "sizeBytes": 7205,
+    "updatedAt": "2027-01-01T08:23:43.190Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_01_01512",
@@ -342,8 +342,8 @@
     "fileName": "A33_25_01Polygon_01512.pmtiles",
     "isMerged": false,
     "municipalityCode": "01512",
-    "sizeBytes": 55642,
-    "updatedAt": "2026-12-11T08:31:26.000Z"
+    "sizeBytes": 55641,
+    "updatedAt": "2027-01-01T05:22:29.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_23_01_01512",

@@ -317,7 +317,7 @@
     "isMerged": false,
     "municipalityCode": "04208",
     "sizeBytes": 12744,
-    "updatedAt": "2026-12-12T17:51:46.000Z"
+    "updatedAt": "2027-01-02T01:11:12.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_04_04208",
@@ -650,8 +650,8 @@
     "fileName": "A33_25_04Polygon_04208.pmtiles",
     "isMerged": false,
     "municipalityCode": "04208",
-    "sizeBytes": 352946,
-    "updatedAt": "2026-12-11T08:39:34.000Z"
+    "sizeBytes": 352943,
+    "updatedAt": "2027-01-01T05:29:34.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_23_030_04208",

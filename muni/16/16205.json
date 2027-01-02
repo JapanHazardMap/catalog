@@ -176,8 +176,8 @@
     "fileName": "A46_a_21_16_16205.pmtiles",
     "isMerged": false,
     "municipalityCode": "16205",
-    "sizeBytes": 177945,
-    "updatedAt": "2026-12-12T11:40:42.000Z"
+    "sizeBytes": 177940,
+    "updatedAt": "2027-01-01T08:19:02.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_b_21_16_16205",
@@ -196,8 +196,8 @@
     "fileName": "A46_b_21_16_16205.pmtiles",
     "isMerged": false,
     "municipalityCode": "16205",
-    "sizeBytes": 134094,
-    "updatedAt": "2026-12-12T11:41:02.000Z"
+    "sizeBytes": 134096,
+    "updatedAt": "2027-01-01T08:19:17.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_16_16205",
@@ -216,8 +216,8 @@
     "fileName": "A46_c_21_16_16205.pmtiles",
     "isMerged": false,
     "municipalityCode": "16205",
-    "sizeBytes": 178247,
-    "updatedAt": "2026-12-12T11:41:22.000Z"
+    "sizeBytes": 178249,
+    "updatedAt": "2027-01-01T08:19:32.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_16_16205",
@@ -277,7 +277,7 @@
     "isMerged": false,
     "municipalityCode": "16205",
     "sizeBytes": 11812,
-    "updatedAt": "2026-12-12T18:01:30.000Z"
+    "updatedAt": "2027-01-02T01:19:41.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_16_16205",
@@ -505,8 +505,8 @@
     "fileName": "A33_25_16Polygon_16205.pmtiles",
     "isMerged": false,
     "municipalityCode": "16205",
-    "sizeBytes": 1588458,
-    "updatedAt": "2026-12-11T09:14:30.000Z"
+    "sizeBytes": 1588420,
+    "updatedAt": "2027-01-01T06:00:55.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_20_16_16205",

@@ -196,8 +196,8 @@
     "fileName": "A54_23_40_40601.pmtiles",
     "isMerged": false,
     "municipalityCode": "40601",
-    "sizeBytes": 21245,
-    "updatedAt": "2026-12-12T18:18:44.000Z"
+    "sizeBytes": 21243,
+    "updatedAt": "2027-01-02T01:33:47.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_20_25_40_20_40601",
@@ -300,8 +300,8 @@
     "fileName": "A33_25_40Polygon_40601.pmtiles",
     "isMerged": false,
     "municipalityCode": "40601",
-    "sizeBytes": 116847,
-    "updatedAt": "2026-12-11T10:48:36.000Z"
+    "sizeBytes": 116849,
+    "updatedAt": "2027-01-01T07:25:29.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_40_40601",

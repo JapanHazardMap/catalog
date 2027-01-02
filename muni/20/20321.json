@@ -297,7 +297,7 @@
     "isMerged": false,
     "municipalityCode": "20321",
     "sizeBytes": 49494,
-    "updatedAt": "2026-12-12T17:12:18.000Z"
+    "updatedAt": "2027-01-01T08:30:03.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A54_23_20_20321",
@@ -316,8 +316,8 @@
     "fileName": "A54_23_20_20321.pmtiles",
     "isMerged": false,
     "municipalityCode": "20321",
-    "sizeBytes": 46989,
-    "updatedAt": "2026-12-12T18:02:58.000Z"
+    "sizeBytes": 46987,
+    "updatedAt": "2027-01-02T01:20:52.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_koshinetsu/A31a_20_25_20_20_20321",
@@ -357,8 +357,8 @@
     "fileName": "A33_25_20Polygon_20321.pmtiles",
     "isMerged": false,
     "municipalityCode": "20321",
-    "sizeBytes": 574014,
-    "updatedAt": "2026-12-11T09:26:10.000Z"
+    "sizeBytes": 574016,
+    "updatedAt": "2027-01-01T06:10:02.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_20_20321",

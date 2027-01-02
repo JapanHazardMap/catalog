@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "01209",
     "sizeBytes": 40127,
-    "updatedAt": "2026-12-12T11:11:54.000Z"
+    "updatedAt": "2027-01-01T08:15:57.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_01_01209",
@@ -216,8 +216,8 @@
     "fileName": "A54_23_01_01209.pmtiles",
     "isMerged": false,
     "municipalityCode": "01209",
-    "sizeBytes": 12384,
-    "updatedAt": "2026-12-12T17:50:22.000Z"
+    "sizeBytes": 12385,
+    "updatedAt": "2027-01-02T01:10:04.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_01_01209",
@@ -382,8 +382,8 @@
     "fileName": "A33_25_01Polygon_01209.pmtiles",
     "isMerged": false,
     "municipalityCode": "01209",
-    "sizeBytes": 482927,
-    "updatedAt": "2026-12-11T08:30:40.000Z"
+    "sizeBytes": 482922,
+    "updatedAt": "2027-01-01T05:21:48.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_01_01209",

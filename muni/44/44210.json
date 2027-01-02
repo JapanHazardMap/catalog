@@ -337,7 +337,7 @@
     "isMerged": false,
     "municipalityCode": "44210",
     "sizeBytes": 8944,
-    "updatedAt": "2026-12-12T18:21:18.000Z"
+    "updatedAt": "2027-01-02T01:36:05.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_10_25_44_10_44210",
@@ -482,8 +482,8 @@
     "fileName": "A33_25_44Polygon_44210.pmtiles",
     "isMerged": false,
     "municipalityCode": "44210",
-    "sizeBytes": 859377,
-    "updatedAt": "2026-12-11T11:06:20.000Z"
+    "sizeBytes": 859365,
+    "updatedAt": "2027-01-01T07:41:32.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_44_44210",

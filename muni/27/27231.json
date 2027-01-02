@@ -196,8 +196,8 @@
     "fileName": "A54_23_27_27231.pmtiles",
     "isMerged": false,
     "municipalityCode": "27231",
-    "sizeBytes": 112020,
-    "updatedAt": "2026-12-12T18:09:22.000Z"
+    "sizeBytes": 106951,
+    "updatedAt": "2027-01-02T01:25:57.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kansai_south/A31a_10_25_27_10_27231",
@@ -363,8 +363,8 @@
     "fileName": "A33_25_27Polygon_27231.pmtiles",
     "isMerged": false,
     "municipalityCode": "27231",
-    "sizeBytes": 44042,
-    "updatedAt": "2026-12-11T09:51:16.000Z"
+    "sizeBytes": 44043,
+    "updatedAt": "2027-01-01T06:33:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_27_27231",

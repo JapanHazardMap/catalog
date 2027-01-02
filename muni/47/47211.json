@@ -336,8 +336,8 @@
     "fileName": "A54_23_47_47211.pmtiles",
     "isMerged": false,
     "municipalityCode": "47211",
-    "sizeBytes": 124619,
-    "updatedAt": "2026-12-12T18:23:04.000Z"
+    "sizeBytes": 124618,
+    "updatedAt": "2027-01-02T01:37:29.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_south/A31a_10_25_47_10_47211",
@@ -462,7 +462,7 @@
     "isMerged": false,
     "municipalityCode": "47211",
     "sizeBytes": 131146,
-    "updatedAt": "2026-12-11T11:17:56.000Z"
+    "updatedAt": "2027-01-01T07:52:36.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_47_47211",

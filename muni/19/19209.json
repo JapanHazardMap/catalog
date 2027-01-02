@@ -336,8 +336,8 @@
     "fileName": "A54_23_19_19209.pmtiles",
     "isMerged": false,
     "municipalityCode": "19209",
-    "sizeBytes": 10366,
-    "updatedAt": "2026-12-12T18:02:22.000Z"
+    "sizeBytes": 10370,
+    "updatedAt": "2027-01-02T01:20:22.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_19_19209",
@@ -523,8 +523,8 @@
     "fileName": "A33_25_19Polygon_19209.pmtiles",
     "isMerged": false,
     "municipalityCode": "19209",
-    "sizeBytes": 584008,
-    "updatedAt": "2026-12-11T09:20:56.000Z"
+    "sizeBytes": 584000,
+    "updatedAt": "2027-01-01T06:06:24.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_19_19209",

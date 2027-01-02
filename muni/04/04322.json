@@ -276,8 +276,8 @@
     "fileName": "A54_23_04_04322.pmtiles",
     "isMerged": false,
     "municipalityCode": "04322",
-    "sizeBytes": 12519,
-    "updatedAt": "2026-12-12T17:51:46.000Z"
+    "sizeBytes": 12520,
+    "updatedAt": "2027-01-02T01:11:12.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_04_04322",
@@ -527,7 +527,7 @@
     "isMerged": false,
     "municipalityCode": "04322",
     "sizeBytes": 259982,
-    "updatedAt": "2026-12-11T08:39:36.000Z"
+    "updatedAt": "2027-01-01T05:29:37.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_04_04322",

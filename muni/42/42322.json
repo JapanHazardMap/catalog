@@ -176,8 +176,8 @@
     "fileName": "A46_a_21_42_42322.pmtiles",
     "isMerged": false,
     "municipalityCode": "42322",
-    "sizeBytes": 18873,
-    "updatedAt": "2026-12-12T12:19:40.000Z"
+    "sizeBytes": 18874,
+    "updatedAt": "2027-01-01T08:22:48.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_42_42322",
@@ -256,8 +256,8 @@
     "fileName": "A54_23_42_42322.pmtiles",
     "isMerged": false,
     "municipalityCode": "42322",
-    "sizeBytes": 11202,
-    "updatedAt": "2026-12-12T18:19:50.000Z"
+    "sizeBytes": 11204,
+    "updatedAt": "2027-01-02T01:34:51.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_10_25_42_10_42322",
@@ -382,7 +382,7 @@
     "isMerged": false,
     "municipalityCode": "42322",
     "sizeBytes": 240211,
-    "updatedAt": "2026-12-11T10:57:20.000Z"
+    "updatedAt": "2027-01-01T07:33:06.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_42_42322",

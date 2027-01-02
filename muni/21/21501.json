@@ -197,7 +197,7 @@
     "isMerged": false,
     "municipalityCode": "21501",
     "sizeBytes": 18336,
-    "updatedAt": "2026-12-12T18:03:50.000Z"
+    "updatedAt": "2027-01-02T01:21:30.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_10_25_21_20_21501",
@@ -384,8 +384,8 @@
     "fileName": "A33_25_21Polygon_21501.pmtiles",
     "isMerged": false,
     "municipalityCode": "21501",
-    "sizeBytes": 58349,
-    "updatedAt": "2026-12-11T09:31:46.000Z"
+    "sizeBytes": 58348,
+    "updatedAt": "2027-01-01T06:15:39.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_21_21501",

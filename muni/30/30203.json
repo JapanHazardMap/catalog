@@ -277,7 +277,7 @@
     "isMerged": false,
     "municipalityCode": "30203",
     "sizeBytes": 199368,
-    "updatedAt": "2026-12-12T18:12:06.000Z"
+    "updatedAt": "2027-01-02T01:28:24.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kansai_south/A31a_10_25_30_10_30203",
@@ -485,8 +485,8 @@
     "fileName": "A33_25_30Polygon_30203.pmtiles",
     "isMerged": false,
     "municipalityCode": "30203",
-    "sizeBytes": 894048,
-    "updatedAt": "2026-12-11T10:02:26.000Z"
+    "sizeBytes": 893997,
+    "updatedAt": "2027-01-01T06:43:44.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_010_30203",

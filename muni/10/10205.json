@@ -356,8 +356,8 @@
     "fileName": "A54_23_10_10205.pmtiles",
     "isMerged": false,
     "municipalityCode": "10205",
-    "sizeBytes": 17053,
-    "updatedAt": "2026-12-12T17:55:06.000Z"
+    "sizeBytes": 17049,
+    "updatedAt": "2027-01-02T01:14:03.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_north/A31a_10_25_10_10_10205",
@@ -628,8 +628,8 @@
     "fileName": "A33_25_10Polygon_10205.pmtiles",
     "isMerged": false,
     "municipalityCode": "10205",
-    "sizeBytes": 119886,
-    "updatedAt": "2026-12-11T08:52:24.000Z"
+    "sizeBytes": 119885,
+    "updatedAt": "2027-01-01T05:40:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_030_10205",

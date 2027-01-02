@@ -176,8 +176,8 @@
     "fileName": "A54_23_07_07544.pmtiles",
     "isMerged": false,
     "municipalityCode": "07544",
-    "sizeBytes": 10069,
-    "updatedAt": "2026-12-12T17:53:10.000Z"
+    "sizeBytes": 10070,
+    "updatedAt": "2027-01-02T01:12:20.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_07Polygon_07544",
@@ -197,7 +197,7 @@
     "isMerged": false,
     "municipalityCode": "07544",
     "sizeBytes": 131837,
-    "updatedAt": "2026-12-11T08:46:16.000Z"
+    "updatedAt": "2027-01-01T05:35:34.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_07_07544",

@@ -257,7 +257,7 @@
     "isMerged": false,
     "municipalityCode": "07322",
     "sizeBytes": 7712,
-    "updatedAt": "2026-12-12T17:53:10.000Z"
+    "updatedAt": "2027-01-02T01:12:21.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tohoku_south/A31a_10_25_07_10_07322",
@@ -360,8 +360,8 @@
     "fileName": "A33_25_07Polygon_07322.pmtiles",
     "isMerged": false,
     "municipalityCode": "07322",
-    "sizeBytes": 68130,
-    "updatedAt": "2026-12-11T08:46:20.000Z"
+    "sizeBytes": 68128,
+    "updatedAt": "2027-01-01T05:35:38.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_07_07322",

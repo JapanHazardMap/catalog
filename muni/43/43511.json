@@ -337,7 +337,7 @@
     "isMerged": false,
     "municipalityCode": "43511",
     "sizeBytes": 23109,
-    "updatedAt": "2026-12-12T18:20:34.000Z"
+    "updatedAt": "2027-01-02T01:35:28.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_south/A31a_20_25_43_10_43511",
@@ -398,8 +398,8 @@
     "fileName": "A33_25_43Polygon_43511.pmtiles",
     "isMerged": false,
     "municipalityCode": "43511",
-    "sizeBytes": 312401,
-    "updatedAt": "2026-12-11T11:02:26.000Z"
+    "sizeBytes": 312395,
+    "updatedAt": "2027-01-01T07:37:35.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_43_43511",

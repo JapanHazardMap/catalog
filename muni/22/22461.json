@@ -416,8 +416,8 @@
     "fileName": "A46_a_21_22_22461.pmtiles",
     "isMerged": false,
     "municipalityCode": "22461",
-    "sizeBytes": 15203,
-    "updatedAt": "2026-12-12T11:51:10.000Z"
+    "sizeBytes": 15202,
+    "updatedAt": "2027-01-01T08:20:34.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_22_22461",
@@ -436,8 +436,8 @@
     "fileName": "A46_c_21_22_22461.pmtiles",
     "isMerged": false,
     "municipalityCode": "22461",
-    "sizeBytes": 30710,
-    "updatedAt": "2026-12-12T11:51:52.000Z"
+    "sizeBytes": 30711,
+    "updatedAt": "2027-01-01T08:21:10.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_22_22461",
@@ -517,7 +517,7 @@
     "isMerged": false,
     "municipalityCode": "22461",
     "sizeBytes": 20531,
-    "updatedAt": "2026-12-12T18:04:34.000Z"
+    "updatedAt": "2027-01-02T01:22:06.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_10_25_22_10_22461",
@@ -621,7 +621,7 @@
     "isMerged": false,
     "municipalityCode": "22461",
     "sizeBytes": 562087,
-    "updatedAt": "2026-12-11T09:36:08.000Z"
+    "updatedAt": "2027-01-01T06:19:43.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_22_22461",

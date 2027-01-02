@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "13211",
     "sizeBytes": 8112,
-    "updatedAt": "2026-12-12T17:58:18.000Z"
+    "updatedAt": "2027-01-02T01:16:43.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_10_25_13_10_13211",
@@ -301,8 +301,8 @@
     "fileName": "A33_25_13Polygon_13211.pmtiles",
     "isMerged": false,
     "municipalityCode": "13211",
-    "sizeBytes": 6661,
-    "updatedAt": "2026-12-11T09:02:24.000Z"
+    "sizeBytes": 6663,
+    "updatedAt": "2027-01-01T05:49:46.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_13_13211",

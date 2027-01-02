@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "26366",
     "sizeBytes": 119220,
-    "updatedAt": "2026-12-12T18:07:56.000Z"
+    "updatedAt": "2027-01-02T01:24:50.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kansai_north/A31a_10_25_86_10_26366",
@@ -385,8 +385,8 @@
     "fileName": "A33_25_26Polygon_26366.pmtiles",
     "isMerged": false,
     "municipalityCode": "26366",
-    "sizeBytes": 158507,
-    "updatedAt": "2026-12-11T09:49:02.000Z"
+    "sizeBytes": 158508,
+    "updatedAt": "2027-01-01T06:31:38.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_23_150_26366",

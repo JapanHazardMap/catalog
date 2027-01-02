@@ -456,8 +456,8 @@
     "fileName": "A54_23_46_46218.pmtiles",
     "isMerged": false,
     "municipalityCode": "46218",
-    "sizeBytes": 180521,
-    "updatedAt": "2026-12-12T18:22:30.000Z"
+    "sizeBytes": 180517,
+    "updatedAt": "2027-01-02T01:37:00.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_south/A31a_10_25_46_10_46218",
@@ -581,8 +581,8 @@
     "fileName": "A33_25_46Polygon_46218.pmtiles",
     "isMerged": false,
     "municipalityCode": "46218",
-    "sizeBytes": 2743751,
-    "updatedAt": "2026-12-11T11:16:02.000Z"
+    "sizeBytes": 2743705,
+    "updatedAt": "2027-01-01T07:49:05.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_20_46_46218",

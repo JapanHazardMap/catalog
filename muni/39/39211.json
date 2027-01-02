@@ -397,7 +397,7 @@
     "isMerged": false,
     "municipalityCode": "39211",
     "sizeBytes": 8737,
-    "updatedAt": "2026-12-12T18:17:10.000Z"
+    "updatedAt": "2027-01-02T01:32:33.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_shikoku/A31a_10_25_88_10_39211",
@@ -584,8 +584,8 @@
     "fileName": "A33_25_39Polygon_39211.pmtiles",
     "isMerged": false,
     "municipalityCode": "39211",
-    "sizeBytes": 496373,
-    "updatedAt": "2026-12-11T10:44:00.000Z"
+    "sizeBytes": 496358,
+    "updatedAt": "2027-01-01T07:21:02.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_39_39211",

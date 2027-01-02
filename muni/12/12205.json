@@ -336,8 +336,8 @@
     "fileName": "A54_23_12_12205.pmtiles",
     "isMerged": false,
     "municipalityCode": "12205",
-    "sizeBytes": 78216,
-    "updatedAt": "2026-12-12T17:57:24.000Z"
+    "sizeBytes": 78219,
+    "updatedAt": "2027-01-02T01:15:50.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_10_25_12_10_12205",
@@ -461,8 +461,8 @@
     "fileName": "A33_25_12Polygon_12205.pmtiles",
     "isMerged": false,
     "municipalityCode": "12205",
-    "sizeBytes": 660020,
-    "updatedAt": "2026-12-11T08:58:30.000Z"
+    "sizeBytes": 660040,
+    "updatedAt": "2027-01-01T05:45:52.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_18_12_12205",

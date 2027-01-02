@@ -317,7 +317,7 @@
     "isMerged": false,
     "municipalityCode": "41207",
     "sizeBytes": 9654,
-    "updatedAt": "2026-12-12T18:19:14.000Z"
+    "updatedAt": "2027-01-02T01:34:24.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_10_25_41_10_41207",
@@ -441,8 +441,8 @@
     "fileName": "A33_25_41Polygon_41207.pmtiles",
     "isMerged": false,
     "municipalityCode": "41207",
-    "sizeBytes": 410731,
-    "updatedAt": "2026-12-11T10:51:16.000Z"
+    "sizeBytes": 410732,
+    "updatedAt": "2027-01-01T07:28:30.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_41_41207",

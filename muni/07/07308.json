@@ -176,8 +176,8 @@
     "fileName": "A46_b_21_07_07308.pmtiles",
     "isMerged": false,
     "municipalityCode": "07308",
-    "sizeBytes": 6813,
-    "updatedAt": "2026-12-12T11:26:06.000Z"
+    "sizeBytes": 6812,
+    "updatedAt": "2027-01-01T08:17:57.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_07_07308",
@@ -216,8 +216,8 @@
     "fileName": "A54_23_07_07308.pmtiles",
     "isMerged": false,
     "municipalityCode": "07308",
-    "sizeBytes": 70476,
-    "updatedAt": "2026-12-12T17:53:08.000Z"
+    "sizeBytes": 70479,
+    "updatedAt": "2027-01-02T01:12:18.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tohoku_south/A31a_10_25_07_10_07308",
@@ -341,8 +341,8 @@
     "fileName": "A33_25_07Polygon_07308.pmtiles",
     "isMerged": false,
     "municipalityCode": "07308",
-    "sizeBytes": 528275,
-    "updatedAt": "2026-12-11T08:46:02.000Z"
+    "sizeBytes": 528273,
+    "updatedAt": "2027-01-01T05:35:21.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_07_07308",

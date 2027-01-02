@@ -316,8 +316,8 @@
     "fileName": "A54_23_23_23211.pmtiles",
     "isMerged": false,
     "municipalityCode": "23211",
-    "sizeBytes": 629481,
-    "updatedAt": "2026-12-12T18:06:08.000Z"
+    "sizeBytes": 629482,
+    "updatedAt": "2027-01-02T01:23:12.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_10_25_23_10_23211",
@@ -588,8 +588,8 @@
     "fileName": "A33_25_23Polygon_23211.pmtiles",
     "isMerged": false,
     "municipalityCode": "23211",
-    "sizeBytes": 5065004,
-    "updatedAt": "2026-12-11T09:39:22.000Z"
+    "sizeBytes": 4470535,
+    "updatedAt": "2027-01-01T06:23:01.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_030_23211",

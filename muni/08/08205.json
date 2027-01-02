@@ -296,8 +296,8 @@
     "fileName": "A54_23_08_08205.pmtiles",
     "isMerged": false,
     "municipalityCode": "08205",
-    "sizeBytes": 175102,
-    "updatedAt": "2026-12-12T17:54:06.000Z"
+    "sizeBytes": 175101,
+    "updatedAt": "2027-01-02T01:13:08.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_north/A31a_10_25_08_10_08205",
@@ -484,8 +484,8 @@
     "fileName": "A33_25_08Polygon_08205.pmtiles",
     "isMerged": false,
     "municipalityCode": "08205",
-    "sizeBytes": 249682,
-    "updatedAt": "2026-12-11T08:47:56.000Z"
+    "sizeBytes": 249684,
+    "updatedAt": "2027-01-01T05:37:12.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_08_08205",

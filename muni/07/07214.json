@@ -356,8 +356,8 @@
     "fileName": "A54_23_07_07214.pmtiles",
     "isMerged": false,
     "municipalityCode": "07214",
-    "sizeBytes": 94242,
-    "updatedAt": "2026-12-12T17:53:06.000Z"
+    "sizeBytes": 94244,
+    "updatedAt": "2027-01-02T01:12:17.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tohoku_south/A31a_10_25_07_10_07214",
@@ -587,7 +587,7 @@
     "isMerged": false,
     "municipalityCode": "07214",
     "sizeBytes": 125108,
-    "updatedAt": "2026-12-11T08:46:18.000Z"
+    "updatedAt": "2027-01-01T05:35:36.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_23_050_07214",

@@ -417,7 +417,7 @@
     "isMerged": false,
     "municipalityCode": "09407",
     "sizeBytes": 23204,
-    "updatedAt": "2026-12-12T17:54:44.000Z"
+    "updatedAt": "2027-01-02T01:13:44.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_09_09407",
@@ -603,8 +603,8 @@
     "fileName": "A33_25_09Polygon_09407.pmtiles",
     "isMerged": false,
     "municipalityCode": "09407",
-    "sizeBytes": 537791,
-    "updatedAt": "2026-12-11T08:50:08.000Z"
+    "sizeBytes": 537787,
+    "updatedAt": "2027-01-01T05:38:59.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_09_09407",

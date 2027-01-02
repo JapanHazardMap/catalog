@@ -336,8 +336,8 @@
     "fileName": "A54_23_46_46221.pmtiles",
     "isMerged": false,
     "municipalityCode": "46221",
-    "sizeBytes": 55235,
-    "updatedAt": "2026-12-12T18:22:32.000Z"
+    "sizeBytes": 55232,
+    "updatedAt": "2027-01-02T01:37:03.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_46Polygon_46221",
@@ -357,7 +357,7 @@
     "isMerged": false,
     "municipalityCode": "46221",
     "sizeBytes": 764351,
-    "updatedAt": "2026-12-11T11:16:26.000Z"
+    "updatedAt": "2027-01-01T07:49:30.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_20_46_46221",

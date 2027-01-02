@@ -357,7 +357,7 @@
     "isMerged": false,
     "municipalityCode": "43205",
     "sizeBytes": 35891,
-    "updatedAt": "2026-12-12T18:20:34.000Z"
+    "updatedAt": "2027-01-02T01:35:28.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_south/A31a_10_25_43_10_43205",
@@ -502,8 +502,8 @@
     "fileName": "A33_25_43Polygon_43205.pmtiles",
     "isMerged": false,
     "municipalityCode": "43205",
-    "sizeBytes": 696127,
-    "updatedAt": "2026-12-11T11:02:06.000Z"
+    "sizeBytes": 696119,
+    "updatedAt": "2027-01-01T07:37:15.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_22_43_43205",

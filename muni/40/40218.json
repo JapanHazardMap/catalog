@@ -176,8 +176,8 @@
     "fileName": "A54_23_40_40218.pmtiles",
     "isMerged": false,
     "municipalityCode": "40218",
-    "sizeBytes": 233090,
-    "updatedAt": "2026-12-12T18:18:32.000Z"
+    "sizeBytes": 233089,
+    "updatedAt": "2027-01-02T01:33:36.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_20_25_40_10_40218",
@@ -218,7 +218,7 @@
     "isMerged": false,
     "municipalityCode": "40218",
     "sizeBytes": 28973,
-    "updatedAt": "2026-12-11T10:48:42.000Z"
+    "updatedAt": "2027-01-01T07:25:34.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_40_40218",

@@ -356,8 +356,8 @@
     "fileName": "A54_23_38_38215.pmtiles",
     "isMerged": false,
     "municipalityCode": "38215",
-    "sizeBytes": 8522,
-    "updatedAt": "2026-12-12T18:16:26.000Z"
+    "sizeBytes": 8524,
+    "updatedAt": "2027-01-02T01:31:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_shikoku/A31a_10_25_38_10_38215",
@@ -523,8 +523,8 @@
     "fileName": "A33_25_38Polygon_38215.pmtiles",
     "isMerged": false,
     "municipalityCode": "38215",
-    "sizeBytes": 490935,
-    "updatedAt": "2026-12-11T10:38:10.000Z"
+    "sizeBytes": 490933,
+    "updatedAt": "2027-01-01T07:16:09.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_030_38215",

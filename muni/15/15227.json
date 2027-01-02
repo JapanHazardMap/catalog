@@ -336,8 +336,8 @@
     "fileName": "A54_23_15_15227.pmtiles",
     "isMerged": false,
     "municipalityCode": "15227",
-    "sizeBytes": 16853,
-    "updatedAt": "2026-12-12T18:01:14.000Z"
+    "sizeBytes": 16855,
+    "updatedAt": "2027-01-02T01:19:29.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_15_15227",
@@ -356,8 +356,8 @@
     "fileName": "A22_16_15_15227.pmtiles",
     "isMerged": false,
     "municipalityCode": "15227",
-    "sizeBytes": 572477,
-    "updatedAt": "2026-12-12T06:19:58.000Z"
+    "sizeBytes": 469394,
+    "updatedAt": "2026-12-25T11:35:36.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_hokuriku/A31a_10_25_15_10_15227",
@@ -629,7 +629,7 @@
     "isMerged": false,
     "municipalityCode": "15227",
     "sizeBytes": 150664,
-    "updatedAt": "2026-12-11T09:12:50.000Z"
+    "updatedAt": "2027-01-01T05:58:55.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_17_15_15227",

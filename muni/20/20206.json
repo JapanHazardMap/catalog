@@ -277,7 +277,7 @@
     "isMerged": false,
     "municipalityCode": "20206",
     "sizeBytes": 73873,
-    "updatedAt": "2026-12-12T17:12:16.000Z"
+    "updatedAt": "2027-01-01T08:30:00.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A54_23_20_20206",
@@ -297,7 +297,7 @@
     "isMerged": false,
     "municipalityCode": "20206",
     "sizeBytes": 8939,
-    "updatedAt": "2026-12-12T18:03:04.000Z"
+    "updatedAt": "2027-01-02T01:20:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_koshinetsu/A31a_20_25_20_10_20206",
@@ -400,8 +400,8 @@
     "fileName": "A33_25_20Polygon_20206.pmtiles",
     "isMerged": false,
     "municipalityCode": "20206",
-    "sizeBytes": 370918,
-    "updatedAt": "2026-12-11T09:26:34.000Z"
+    "sizeBytes": 370920,
+    "updatedAt": "2027-01-01T06:10:22.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_20_20206",

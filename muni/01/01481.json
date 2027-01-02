@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "01481",
     "sizeBytes": 13438,
-    "updatedAt": "2026-12-12T11:12:42.000Z"
+    "updatedAt": "2027-01-01T08:16:36.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_01_01481",
@@ -257,8 +257,8 @@
     "fileName": "A33_25_01Polygon_01481.pmtiles",
     "isMerged": false,
     "municipalityCode": "01481",
-    "sizeBytes": 153301,
-    "updatedAt": "2026-12-11T08:31:02.000Z"
+    "sizeBytes": 153299,
+    "updatedAt": "2027-01-01T05:22:08.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_23_01_01481",

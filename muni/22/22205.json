@@ -397,7 +397,7 @@
     "isMerged": false,
     "municipalityCode": "22205",
     "sizeBytes": 44667,
-    "updatedAt": "2026-12-12T18:04:32.000Z"
+    "updatedAt": "2027-01-02T01:22:04.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_20_25_22_20_22205",
@@ -437,8 +437,8 @@
     "fileName": "A33_25_22Polygon_22205.pmtiles",
     "isMerged": false,
     "municipalityCode": "22205",
-    "sizeBytes": 615757,
-    "updatedAt": "2026-12-11T09:36:00.000Z"
+    "sizeBytes": 615759,
+    "updatedAt": "2027-01-01T06:19:37.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_22_22205",

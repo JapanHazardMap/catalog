@@ -197,7 +197,7 @@
     "isMerged": false,
     "municipalityCode": "20425",
     "sizeBytes": 124399,
-    "updatedAt": "2026-12-12T17:12:08.000Z"
+    "updatedAt": "2027-01-01T08:29:53.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_koshinetsu/A31a_20_25_20_10_20425",
@@ -279,8 +279,8 @@
     "fileName": "A33_25_20Polygon_20425.pmtiles",
     "isMerged": false,
     "municipalityCode": "20425",
-    "sizeBytes": 110931,
-    "updatedAt": "2026-12-11T09:27:00.000Z"
+    "sizeBytes": 110934,
+    "updatedAt": "2027-01-01T06:10:47.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_20_20425",

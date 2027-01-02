@@ -196,8 +196,8 @@
     "fileName": "A46_a_21_31_31329.pmtiles",
     "isMerged": false,
     "municipalityCode": "31329",
-    "sizeBytes": 34925,
-    "updatedAt": "2026-12-12T12:03:00.000Z"
+    "sizeBytes": 34924,
+    "updatedAt": "2027-01-01T08:21:52.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_b_21_31_31329",
@@ -216,8 +216,8 @@
     "fileName": "A46_b_21_31_31329.pmtiles",
     "isMerged": false,
     "municipalityCode": "31329",
-    "sizeBytes": 20158,
-    "updatedAt": "2026-12-12T12:03:14.000Z"
+    "sizeBytes": 20159,
+    "updatedAt": "2027-01-01T08:22:04.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_31_31329",
@@ -237,7 +237,7 @@
     "isMerged": false,
     "municipalityCode": "31329",
     "sizeBytes": 18652,
-    "updatedAt": "2026-12-12T12:03:28.000Z"
+    "updatedAt": "2027-01-01T08:22:14.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_31_31329",
@@ -296,8 +296,8 @@
     "fileName": "A54_23_31_31329.pmtiles",
     "isMerged": false,
     "municipalityCode": "31329",
-    "sizeBytes": 10767,
-    "updatedAt": "2026-12-12T18:12:30.000Z"
+    "sizeBytes": 10766,
+    "updatedAt": "2027-01-02T01:28:46.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_31_31329",
@@ -546,8 +546,8 @@
     "fileName": "A33_25_31Polygon_31329.pmtiles",
     "isMerged": false,
     "municipalityCode": "31329",
-    "sizeBytes": 609397,
-    "updatedAt": "2026-12-11T10:04:36.000Z"
+    "sizeBytes": 609396,
+    "updatedAt": "2027-01-01T06:46:25.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_100_31329",

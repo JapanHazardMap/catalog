@@ -176,8 +176,8 @@
     "fileName": "A54_23_47_47328.pmtiles",
     "isMerged": false,
     "municipalityCode": "47328",
-    "sizeBytes": 25764,
-    "updatedAt": "2026-12-12T18:23:06.000Z"
+    "sizeBytes": 25762,
+    "updatedAt": "2027-01-02T01:37:31.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_47Polygon_47328",
@@ -197,7 +197,7 @@
     "isMerged": false,
     "municipalityCode": "47328",
     "sizeBytes": 75058,
-    "updatedAt": "2026-12-11T11:17:58.000Z"
+    "updatedAt": "2027-01-01T07:52:37.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_47_47328",

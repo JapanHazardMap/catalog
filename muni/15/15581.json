@@ -356,8 +356,8 @@
     "fileName": "A22_16_15_15581.pmtiles",
     "isMerged": false,
     "municipalityCode": "15581",
-    "sizeBytes": 373045,
-    "updatedAt": "2026-12-12T06:20:08.000Z"
+    "sizeBytes": 300665,
+    "updatedAt": "2026-12-25T11:35:40.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_hokuriku/A31a_10_25_15_10_15581",
@@ -670,8 +670,8 @@
     "fileName": "A33_25_15Polygon_15581.pmtiles",
     "isMerged": false,
     "municipalityCode": "15581",
-    "sizeBytes": 205460,
-    "updatedAt": "2026-12-11T09:12:48.000Z"
+    "sizeBytes": 205459,
+    "updatedAt": "2027-01-01T05:58:54.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_15_15581",

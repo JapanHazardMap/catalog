@@ -256,8 +256,8 @@
     "fileName": "A46_a_21_22_22306.pmtiles",
     "isMerged": false,
     "municipalityCode": "22306",
-    "sizeBytes": 9980,
-    "updatedAt": "2026-12-12T11:51:10.000Z"
+    "sizeBytes": 9978,
+    "updatedAt": "2027-01-01T08:20:34.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_22_22306",
@@ -277,7 +277,7 @@
     "isMerged": false,
     "municipalityCode": "22306",
     "sizeBytes": 15165,
-    "updatedAt": "2026-12-12T11:51:52.000Z"
+    "updatedAt": "2027-01-01T08:21:11.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_22_22306",
@@ -482,8 +482,8 @@
     "fileName": "A33_25_22Polygon_22306.pmtiles",
     "isMerged": false,
     "municipalityCode": "22306",
-    "sizeBytes": 282540,
-    "updatedAt": "2026-12-11T09:36:20.000Z"
+    "sizeBytes": 282541,
+    "updatedAt": "2027-01-01T06:19:55.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_22_22306",

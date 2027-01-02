@@ -397,7 +397,7 @@
     "isMerged": false,
     "municipalityCode": "03301",
     "sizeBytes": 8557,
-    "updatedAt": "2026-12-12T17:51:04.000Z"
+    "updatedAt": "2027-01-02T01:10:40.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_03_03301",
@@ -562,8 +562,8 @@
     "fileName": "A33_25_03Polygon_03301.pmtiles",
     "isMerged": false,
     "municipalityCode": "03301",
-    "sizeBytes": 272949,
-    "updatedAt": "2026-12-11T08:37:04.000Z"
+    "sizeBytes": 272948,
+    "updatedAt": "2027-01-01T05:27:04.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_03_03301",

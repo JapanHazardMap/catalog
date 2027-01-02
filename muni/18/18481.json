@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "18481",
     "sizeBytes": 43462,
-    "updatedAt": "2026-12-12T11:44:46.000Z"
+    "updatedAt": "2027-01-01T08:20:05.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A48_21_18_18481",
@@ -362,8 +362,8 @@
     "fileName": "A33_25_18Polygon_18481.pmtiles",
     "isMerged": false,
     "municipalityCode": "18481",
-    "sizeBytes": 335983,
-    "updatedAt": "2026-12-11T09:18:58.000Z"
+    "sizeBytes": 335981,
+    "updatedAt": "2027-01-01T06:04:34.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_23_18_18481",

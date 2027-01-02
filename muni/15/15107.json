@@ -336,8 +336,8 @@
     "fileName": "A22_16_15_15107.pmtiles",
     "isMerged": false,
     "municipalityCode": "15107",
-    "sizeBytes": 611509,
-    "updatedAt": "2026-12-12T06:20:00.000Z"
+    "sizeBytes": 586302,
+    "updatedAt": "2026-12-25T11:35:34.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_hokuriku/A31a_10_25_15_10_15107",
@@ -588,7 +588,7 @@
     "isMerged": false,
     "municipalityCode": "15107",
     "sizeBytes": 68779,
-    "updatedAt": "2026-12-11T09:12:52.000Z"
+    "updatedAt": "2027-01-01T05:58:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_17_15_15107",

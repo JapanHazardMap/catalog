@@ -176,8 +176,8 @@
     "fileName": "A54_23_23_23113.pmtiles",
     "isMerged": false,
     "municipalityCode": "23113",
-    "sizeBytes": 235601,
-    "updatedAt": "2026-12-12T18:06:06.000Z"
+    "sizeBytes": 235605,
+    "updatedAt": "2027-01-02T01:23:10.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_10_25_23_10_23113",
@@ -490,8 +490,8 @@
     "fileName": "A33_25_23Polygon_23113.pmtiles",
     "isMerged": false,
     "municipalityCode": "23113",
-    "sizeBytes": 119198,
-    "updatedAt": "2026-12-11T09:39:46.000Z"
+    "sizeBytes": 119199,
+    "updatedAt": "2027-01-01T06:23:25.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_100_23113",

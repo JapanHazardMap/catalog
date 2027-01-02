@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "07545",
     "sizeBytes": 22877,
-    "updatedAt": "2026-12-12T17:53:08.000Z"
+    "updatedAt": "2027-01-02T01:12:19.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_07Polygon_07545",
@@ -196,8 +196,8 @@
     "fileName": "A33_25_07Polygon_07545.pmtiles",
     "isMerged": false,
     "municipalityCode": "07545",
-    "sizeBytes": 34315,
-    "updatedAt": "2026-12-11T08:46:22.000Z"
+    "sizeBytes": 34316,
+    "updatedAt": "2027-01-01T05:35:39.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_23_07_07545",

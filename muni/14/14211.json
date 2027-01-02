@@ -316,8 +316,8 @@
     "fileName": "A54_23_14_14211.pmtiles",
     "isMerged": false,
     "municipalityCode": "14211",
-    "sizeBytes": 91906,
-    "updatedAt": "2026-12-12T18:00:46.000Z"
+    "sizeBytes": 91904,
+    "updatedAt": "2027-01-02T01:18:42.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_10_25_14_10_14211",
@@ -399,8 +399,8 @@
     "fileName": "A33_25_14Polygon_14211.pmtiles",
     "isMerged": false,
     "municipalityCode": "14211",
-    "sizeBytes": 665156,
-    "updatedAt": "2026-12-11T09:07:54.000Z"
+    "sizeBytes": 665153,
+    "updatedAt": "2027-01-01T05:53:44.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_14_14211",

@@ -376,8 +376,8 @@
     "fileName": "A54_23_30_30401.pmtiles",
     "isMerged": false,
     "municipalityCode": "30401",
-    "sizeBytes": 47073,
-    "updatedAt": "2026-12-12T18:12:08.000Z"
+    "sizeBytes": 47072,
+    "updatedAt": "2027-01-02T01:28:25.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kansai_south/A31a_10_25_30_10_30401",
@@ -501,8 +501,8 @@
     "fileName": "A33_25_30Polygon_30401.pmtiles",
     "isMerged": false,
     "municipalityCode": "30401",
-    "sizeBytes": 800408,
-    "updatedAt": "2026-12-11T10:02:20.000Z"
+    "sizeBytes": 800392,
+    "updatedAt": "2027-01-01T06:43:39.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_30_30401",

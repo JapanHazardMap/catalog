@@ -456,8 +456,8 @@
     "fileName": "A54_23_34_34210.pmtiles",
     "isMerged": false,
     "municipalityCode": "34210",
-    "sizeBytes": 81342,
-    "updatedAt": "2026-12-12T18:14:26.000Z"
+    "sizeBytes": 81338,
+    "updatedAt": "2027-01-02T01:30:17.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_34_34210",
@@ -601,8 +601,8 @@
     "fileName": "A33_25_34Line_34210.pmtiles",
     "isMerged": false,
     "municipalityCode": "34210",
-    "sizeBytes": 301504,
-    "updatedAt": "2026-12-11T10:13:58.000Z"
+    "sizeBytes": 281021,
+    "updatedAt": "2027-01-01T06:55:15.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_34Polygon_34210",
@@ -621,8 +621,8 @@
     "fileName": "A33_25_34Polygon_34210.pmtiles",
     "isMerged": false,
     "municipalityCode": "34210",
-    "sizeBytes": 3400074,
-    "updatedAt": "2026-12-11T10:22:42.000Z"
+    "sizeBytes": 3400076,
+    "updatedAt": "2027-01-01T07:00:33.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_34_34210",

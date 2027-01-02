@@ -176,8 +176,8 @@
     "fileName": "A54_23_13_13220.pmtiles",
     "isMerged": false,
     "municipalityCode": "13220",
-    "sizeBytes": 9370,
-    "updatedAt": "2026-12-12T17:58:16.000Z"
+    "sizeBytes": 9369,
+    "updatedAt": "2027-01-02T01:16:42.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_20_25_13_20_13220",
@@ -260,7 +260,7 @@
     "isMerged": false,
     "municipalityCode": "13220",
     "sizeBytes": 44351,
-    "updatedAt": "2026-12-11T09:02:18.000Z"
+    "updatedAt": "2027-01-01T05:49:42.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_13_13220",

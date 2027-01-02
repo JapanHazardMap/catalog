@@ -276,8 +276,8 @@
     "fileName": "A54_23_07_07447.pmtiles",
     "isMerged": false,
     "municipalityCode": "07447",
-    "sizeBytes": 15493,
-    "updatedAt": "2026-12-12T17:53:10.000Z"
+    "sizeBytes": 15495,
+    "updatedAt": "2027-01-02T01:12:20.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_07_07447",
@@ -506,7 +506,7 @@
     "isMerged": false,
     "municipalityCode": "07447",
     "sizeBytes": 216544,
-    "updatedAt": "2026-12-11T08:46:14.000Z"
+    "updatedAt": "2027-01-01T05:35:32.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_010_07447",

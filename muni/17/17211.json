@@ -356,8 +356,8 @@
     "fileName": "A54_23_17_17211.pmtiles",
     "isMerged": false,
     "municipalityCode": "17211",
-    "sizeBytes": 64480,
-    "updatedAt": "2026-12-12T18:01:48.000Z"
+    "sizeBytes": 64481,
+    "updatedAt": "2027-01-02T01:19:55.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_17_17211",
@@ -607,7 +607,7 @@
     "isMerged": false,
     "municipalityCode": "17211",
     "sizeBytes": 151163,
-    "updatedAt": "2026-12-11T09:16:28.000Z"
+    "updatedAt": "2027-01-01T06:02:39.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_17_17_17211",

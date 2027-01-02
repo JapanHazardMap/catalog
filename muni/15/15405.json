@@ -276,8 +276,8 @@
     "fileName": "A54_23_15_15405.pmtiles",
     "isMerged": false,
     "municipalityCode": "15405",
-    "sizeBytes": 8485,
-    "updatedAt": "2026-12-12T18:01:16.000Z"
+    "sizeBytes": 8488,
+    "updatedAt": "2027-01-02T01:19:29.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_15_15405",
@@ -296,8 +296,8 @@
     "fileName": "A22_16_15_15405.pmtiles",
     "isMerged": false,
     "municipalityCode": "15405",
-    "sizeBytes": 170492,
-    "updatedAt": "2026-12-12T06:20:10.000Z"
+    "sizeBytes": 170425,
+    "updatedAt": "2026-12-25T11:35:40.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_hokuriku/A31a_10_25_15_20_15405",
@@ -421,8 +421,8 @@
     "fileName": "A33_25_15Polygon_15405.pmtiles",
     "isMerged": false,
     "municipalityCode": "15405",
-    "sizeBytes": 305326,
-    "updatedAt": "2026-12-11T09:12:42.000Z"
+    "sizeBytes": 305325,
+    "updatedAt": "2027-01-01T05:58:47.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_17_15_15405",

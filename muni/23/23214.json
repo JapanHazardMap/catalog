@@ -356,8 +356,8 @@
     "fileName": "A54_23_23_23214.pmtiles",
     "isMerged": false,
     "municipalityCode": "23214",
-    "sizeBytes": 53130,
-    "updatedAt": "2026-12-12T18:06:18.000Z"
+    "sizeBytes": 53132,
+    "updatedAt": "2027-01-02T01:23:21.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_10_25_23_20_23214",
@@ -461,7 +461,7 @@
     "isMerged": false,
     "municipalityCode": "23214",
     "sizeBytes": 365699,
-    "updatedAt": "2026-12-11T09:39:42.000Z"
+    "updatedAt": "2027-01-01T06:23:20.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_22_23_23214",

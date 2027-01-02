@@ -276,8 +276,8 @@
     "fileName": "A22_16_15_15223.pmtiles",
     "isMerged": false,
     "municipalityCode": "15223",
-    "sizeBytes": 754742,
-    "updatedAt": "2026-12-12T06:20:00.000Z"
+    "sizeBytes": 657471,
+    "updatedAt": "2026-12-25T11:35:34.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_hokuriku/A31a_10_25_15_10_15223",
@@ -527,8 +527,8 @@
     "fileName": "A33_25_15Polygon_15223.pmtiles",
     "isMerged": false,
     "municipalityCode": "15223",
-    "sizeBytes": 152735,
-    "updatedAt": "2026-12-11T09:12:50.000Z"
+    "sizeBytes": 152734,
+    "updatedAt": "2027-01-01T05:58:55.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_17_15_15223",

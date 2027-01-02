@@ -216,8 +216,8 @@
     "fileName": "A54_23_08_08223.pmtiles",
     "isMerged": false,
     "municipalityCode": "08223",
-    "sizeBytes": 39835,
-    "updatedAt": "2026-12-12T17:54:10.000Z"
+    "sizeBytes": 39833,
+    "updatedAt": "2027-01-02T01:13:11.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_north/A31a_10_25_83_10_08223",
@@ -383,8 +383,8 @@
     "fileName": "A33_25_08Polygon_08223.pmtiles",
     "isMerged": false,
     "municipalityCode": "08223",
-    "sizeBytes": 128953,
-    "updatedAt": "2026-12-11T08:47:56.000Z"
+    "sizeBytes": 128955,
+    "updatedAt": "2027-01-01T05:37:14.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_100_08223",

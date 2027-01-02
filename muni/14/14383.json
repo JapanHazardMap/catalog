@@ -336,8 +336,8 @@
     "fileName": "A54_23_14_14383.pmtiles",
     "isMerged": false,
     "municipalityCode": "14383",
-    "sizeBytes": 18314,
-    "updatedAt": "2026-12-12T18:00:48.000Z"
+    "sizeBytes": 18313,
+    "updatedAt": "2027-01-02T01:18:44.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_14Polygon_14383",
@@ -357,7 +357,7 @@
     "isMerged": false,
     "municipalityCode": "14383",
     "sizeBytes": 122094,
-    "updatedAt": "2026-12-11T09:08:34.000Z"
+    "updatedAt": "2027-01-01T05:54:21.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_20_14_14383",

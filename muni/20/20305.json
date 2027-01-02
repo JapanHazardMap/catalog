@@ -196,8 +196,8 @@
     "fileName": "A52_23_20Polygon_20305.pmtiles",
     "isMerged": false,
     "municipalityCode": "20305",
-    "sizeBytes": 75116,
-    "updatedAt": "2026-12-12T17:12:18.000Z"
+    "sizeBytes": 75117,
+    "updatedAt": "2027-01-01T08:30:01.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_koshinetsu/A31a_20_25_20_10_20305",
@@ -322,7 +322,7 @@
     "isMerged": false,
     "municipalityCode": "20305",
     "sizeBytes": 135031,
-    "updatedAt": "2026-12-11T09:27:00.000Z"
+    "updatedAt": "2027-01-01T06:10:47.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_20_20305",

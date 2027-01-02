@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "01607",
     "sizeBytes": 14754,
-    "updatedAt": "2026-12-12T11:12:42.000Z"
+    "updatedAt": "2027-01-01T08:16:35.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_01_01607",
@@ -216,8 +216,8 @@
     "fileName": "A54_23_01_01607.pmtiles",
     "isMerged": false,
     "municipalityCode": "01607",
-    "sizeBytes": 17084,
-    "updatedAt": "2026-12-12T17:50:22.000Z"
+    "sizeBytes": 17082,
+    "updatedAt": "2027-01-02T01:10:04.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_01_01607",
@@ -361,8 +361,8 @@
     "fileName": "A33_25_01Polygon_01607.pmtiles",
     "isMerged": false,
     "municipalityCode": "01607",
-    "sizeBytes": 285581,
-    "updatedAt": "2026-12-11T08:30:46.000Z"
+    "sizeBytes": 285578,
+    "updatedAt": "2027-01-01T05:21:53.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_23_01_01607",

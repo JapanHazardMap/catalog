@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "45382",
     "sizeBytes": 92752,
-    "updatedAt": "2026-12-12T18:21:48.000Z"
+    "updatedAt": "2027-01-02T01:36:30.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_south/A31a_10_25_89_10_45382",
@@ -301,8 +301,8 @@
     "fileName": "A33_25_45Polygon_45382.pmtiles",
     "isMerged": false,
     "municipalityCode": "45382",
-    "sizeBytes": 226089,
-    "updatedAt": "2026-12-11T11:09:36.000Z"
+    "sizeBytes": 226093,
+    "updatedAt": "2027-01-01T07:44:35.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_010_45382",

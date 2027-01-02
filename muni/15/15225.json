@@ -356,8 +356,8 @@
     "fileName": "A22_16_15_15225.pmtiles",
     "isMerged": false,
     "municipalityCode": "15225",
-    "sizeBytes": 935348,
-    "updatedAt": "2026-12-12T06:19:44.000Z"
+    "sizeBytes": 933011,
+    "updatedAt": "2026-12-25T11:35:20.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_hokuriku/A31a_10_25_15_10_15225",
@@ -692,7 +692,7 @@
     "isMerged": false,
     "municipalityCode": "15225",
     "sizeBytes": 1030823,
-    "updatedAt": "2026-12-11T09:12:32.000Z"
+    "updatedAt": "2027-01-01T05:58:37.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_010_15225",

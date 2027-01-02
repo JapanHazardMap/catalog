@@ -217,7 +217,7 @@
     "isMerged": false,
     "municipalityCode": "40205",
     "sizeBytes": 192990,
-    "updatedAt": "2026-12-12T18:18:30.000Z"
+    "updatedAt": "2027-01-02T01:33:36.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_10_25_40_10_40205",
@@ -467,8 +467,8 @@
     "fileName": "A33_25_40Polygon_40205.pmtiles",
     "isMerged": false,
     "municipalityCode": "40205",
-    "sizeBytes": 726026,
-    "updatedAt": "2026-12-11T10:47:58.000Z"
+    "sizeBytes": 726028,
+    "updatedAt": "2027-01-01T07:24:55.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_010_40205",

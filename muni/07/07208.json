@@ -337,7 +337,7 @@
     "isMerged": false,
     "municipalityCode": "07208",
     "sizeBytes": 59371,
-    "updatedAt": "2026-12-12T11:25:42.000Z"
+    "updatedAt": "2027-01-01T08:17:37.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_b_21_07_07208",
@@ -356,8 +356,8 @@
     "fileName": "A46_b_21_07_07208.pmtiles",
     "isMerged": false,
     "municipalityCode": "07208",
-    "sizeBytes": 113700,
-    "updatedAt": "2026-12-12T11:26:06.000Z"
+    "sizeBytes": 113699,
+    "updatedAt": "2027-01-01T08:17:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_07_07208",
@@ -376,8 +376,8 @@
     "fileName": "A46_c_21_07_07208.pmtiles",
     "isMerged": false,
     "municipalityCode": "07208",
-    "sizeBytes": 69450,
-    "updatedAt": "2026-12-12T11:26:30.000Z"
+    "sizeBytes": 69449,
+    "updatedAt": "2027-01-01T08:18:15.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_07_07208",
@@ -416,8 +416,8 @@
     "fileName": "A48_21_07_07208.pmtiles",
     "isMerged": false,
     "municipalityCode": "07208",
-    "sizeBytes": 15230,
-    "updatedAt": "2026-12-12T13:34:30.000Z"
+    "sizeBytes": 15231,
+    "updatedAt": "2027-01-01T08:24:14.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A54_23_07_07208",
@@ -437,7 +437,7 @@
     "isMerged": false,
     "municipalityCode": "07208",
     "sizeBytes": 20966,
-    "updatedAt": "2026-12-12T17:53:08.000Z"
+    "updatedAt": "2027-01-02T01:12:20.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_07_07208",
@@ -791,8 +791,8 @@
     "fileName": "A33_25_07Polygon_07208.pmtiles",
     "isMerged": false,
     "municipalityCode": "07208",
-    "sizeBytes": 488103,
-    "updatedAt": "2026-12-11T08:46:06.000Z"
+    "sizeBytes": 488101,
+    "updatedAt": "2027-01-01T05:35:24.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_010_07208",

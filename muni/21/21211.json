@@ -376,8 +376,8 @@
     "fileName": "A54_23_21_21211.pmtiles",
     "isMerged": false,
     "municipalityCode": "21211",
-    "sizeBytes": 125211,
-    "updatedAt": "2026-12-12T18:03:48.000Z"
+    "sizeBytes": 125208,
+    "updatedAt": "2027-01-02T01:21:29.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_10_25_21_20_21211",
@@ -607,7 +607,7 @@
     "isMerged": false,
     "municipalityCode": "21211",
     "sizeBytes": 382317,
-    "updatedAt": "2026-12-11T09:31:36.000Z"
+    "updatedAt": "2027-01-01T06:15:29.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_21_21211",

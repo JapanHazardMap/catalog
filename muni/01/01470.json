@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "01470",
     "sizeBytes": 21721,
-    "updatedAt": "2026-12-12T11:12:40.000Z"
+    "updatedAt": "2027-01-01T08:16:35.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_01_01470",
@@ -342,8 +342,8 @@
     "fileName": "A33_25_01Polygon_01470.pmtiles",
     "isMerged": false,
     "municipalityCode": "01470",
-    "sizeBytes": 36631,
-    "updatedAt": "2026-12-11T08:31:28.000Z"
+    "sizeBytes": 36628,
+    "updatedAt": "2027-01-01T05:22:30.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_23_010_01470",

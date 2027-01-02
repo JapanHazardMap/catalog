@@ -237,7 +237,7 @@
     "isMerged": false,
     "municipalityCode": "15586",
     "sizeBytes": 59340,
-    "updatedAt": "2026-12-12T06:20:10.000Z"
+    "updatedAt": "2026-12-25T11:35:40.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_15Polygon_15586",
@@ -256,8 +256,8 @@
     "fileName": "A33_25_15Polygon_15586.pmtiles",
     "isMerged": false,
     "municipalityCode": "15586",
-    "sizeBytes": 35588,
-    "updatedAt": "2026-12-11T09:12:52.000Z"
+    "sizeBytes": 35586,
+    "updatedAt": "2027-01-01T05:58:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_17_15_15586",

@@ -336,8 +336,8 @@
     "fileName": "A46_c_21_07_07212.pmtiles",
     "isMerged": false,
     "municipalityCode": "07212",
-    "sizeBytes": 12722,
-    "updatedAt": "2026-12-12T11:26:30.000Z"
+    "sizeBytes": 12723,
+    "updatedAt": "2027-01-01T08:18:16.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_07_07212",
@@ -358,6 +358,26 @@
     "municipalityCode": "07212",
     "sizeBytes": 22945,
     "updatedAt": "2026-12-12T12:37:52.000Z"
+  },
+  {
+    "id": "ksj_raw_pmtiles/A48_21_07_07212",
+    "name": "[A48] A48_21_07_07212",
+    "titleJa": "A48",
+    "type": "pmtiles",
+    "url": "/ksj_raw_pmtiles/A48/full/07/A48_21_07_07212.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/ksj_raw_pmtiles/A48/full/07/A48_21_07_07212.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "ksj_raw_pmtiles",
+    "pipelineId": "ksj",
+    "datasetId": "A48",
+    "category": "full",
+    "regionCode": "07",
+    "fileName": "A48_21_07_07212.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "07212",
+    "sizeBytes": 10882,
+    "updatedAt": "2027-01-01T08:24:18.815Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tohoku_south/A31a_10_25_07_10_07212",
@@ -481,8 +501,8 @@
     "fileName": "A33_25_07Polygon_07212.pmtiles",
     "isMerged": false,
     "municipalityCode": "07212",
-    "sizeBytes": 330011,
-    "updatedAt": "2026-12-11T08:46:08.000Z"
+    "sizeBytes": 330008,
+    "updatedAt": "2027-01-01T05:35:27.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_23_07_07212",

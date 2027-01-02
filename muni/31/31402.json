@@ -197,7 +197,7 @@
     "isMerged": false,
     "municipalityCode": "31402",
     "sizeBytes": 26237,
-    "updatedAt": "2026-12-12T12:03:00.000Z"
+    "updatedAt": "2027-01-01T08:21:52.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_31_31402",
@@ -360,8 +360,8 @@
     "fileName": "A33_25_31Polygon_31402.pmtiles",
     "isMerged": false,
     "municipalityCode": "31402",
-    "sizeBytes": 312724,
-    "updatedAt": "2026-12-11T10:04:38.000Z"
+    "sizeBytes": 312723,
+    "updatedAt": "2027-01-01T06:46:28.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_31_31402",

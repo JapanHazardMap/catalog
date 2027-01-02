@@ -297,7 +297,7 @@
     "isMerged": false,
     "municipalityCode": "04361",
     "sizeBytes": 12262,
-    "updatedAt": "2026-12-12T17:51:44.000Z"
+    "updatedAt": "2027-01-02T01:11:11.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tohoku_south/A31a_10_25_82_10_04361",
@@ -400,8 +400,8 @@
     "fileName": "A33_25_04Polygon_04361.pmtiles",
     "isMerged": false,
     "municipalityCode": "04361",
-    "sizeBytes": 86575,
-    "updatedAt": "2026-12-11T08:39:44.000Z"
+    "sizeBytes": 86574,
+    "updatedAt": "2027-01-01T05:29:44.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_22_04_04361",

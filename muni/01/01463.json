@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "01463",
     "sizeBytes": 10849,
-    "updatedAt": "2026-12-12T11:11:56.000Z"
+    "updatedAt": "2027-01-01T08:15:59.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_01_01463",
@@ -196,8 +196,8 @@
     "fileName": "A46_c_21_01_01463.pmtiles",
     "isMerged": false,
     "municipalityCode": "01463",
-    "sizeBytes": 12800,
-    "updatedAt": "2026-12-12T11:12:42.000Z"
+    "sizeBytes": 12802,
+    "updatedAt": "2027-01-01T08:16:36.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_01_01463",
@@ -382,8 +382,8 @@
     "fileName": "A33_25_01Polygon_01463.pmtiles",
     "isMerged": false,
     "municipalityCode": "01463",
-    "sizeBytes": 54474,
-    "updatedAt": "2026-12-11T08:31:26.000Z"
+    "sizeBytes": 54472,
+    "updatedAt": "2027-01-01T05:22:29.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_01_01463",

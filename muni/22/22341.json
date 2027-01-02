@@ -416,8 +416,28 @@
     "fileName": "A54_23_22_22341.pmtiles",
     "isMerged": false,
     "municipalityCode": "22341",
-    "sizeBytes": 4942,
-    "updatedAt": "2026-12-12T18:04:34.000Z"
+    "sizeBytes": 4941,
+    "updatedAt": "2027-01-02T01:22:07.000Z"
+  },
+  {
+    "id": "ksj_raw_pmtiles_A31a/A31a_41_25_85_10_22341",
+    "name": "[A31a] A31a_41_25_85_10_22341",
+    "titleJa": "A31a",
+    "type": "pmtiles",
+    "url": "/ksj_raw_pmtiles_A31a/A31a/full/22/A31a_41_25_85_10_22341.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/ksj_raw_pmtiles_A31a/A31a/full/22/A31a_41_25_85_10_22341.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "ksj_raw_pmtiles_A31a",
+    "pipelineId": "ksj",
+    "datasetId": "A31a",
+    "category": "full",
+    "regionCode": "22",
+    "fileName": "A31a_41_25_85_10_22341.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "22341",
+    "sizeBytes": 3245,
+    "updatedAt": "2026-12-31T22:21:21.245Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_10_25_22_10_22341",
@@ -625,8 +645,8 @@
     "fileName": "A33_25_22Polygon_22341.pmtiles",
     "isMerged": false,
     "municipalityCode": "22341",
-    "sizeBytes": 47968,
-    "updatedAt": "2026-12-11T09:36:26.000Z"
+    "sizeBytes": 47970,
+    "updatedAt": "2027-01-01T06:20:00.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_22_22341",

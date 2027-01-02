@@ -416,8 +416,8 @@
     "fileName": "A54_23_03_03205.pmtiles",
     "isMerged": false,
     "municipalityCode": "03205",
-    "sizeBytes": 65700,
-    "updatedAt": "2026-12-12T17:51:02.000Z"
+    "sizeBytes": 65701,
+    "updatedAt": "2027-01-02T01:10:39.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_03_03205",
@@ -687,8 +687,8 @@
     "fileName": "A33_25_03Polygon_03205.pmtiles",
     "isMerged": false,
     "municipalityCode": "03205",
-    "sizeBytes": 805365,
-    "updatedAt": "2026-12-11T08:36:52.000Z"
+    "sizeBytes": 805372,
+    "updatedAt": "2027-01-01T05:26:52.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_010_03205",

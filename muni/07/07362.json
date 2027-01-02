@@ -256,8 +256,8 @@
     "fileName": "A46_a_21_07_07362.pmtiles",
     "isMerged": false,
     "municipalityCode": "07362",
-    "sizeBytes": 11975,
-    "updatedAt": "2026-12-12T11:25:44.000Z"
+    "sizeBytes": 11973,
+    "updatedAt": "2027-01-01T08:17:39.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_07_07362",
@@ -443,7 +443,7 @@
     "isMerged": false,
     "municipalityCode": "07362",
     "sizeBytes": 199289,
-    "updatedAt": "2026-12-11T08:46:14.000Z"
+    "updatedAt": "2027-01-01T05:35:33.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_07_07362",

@@ -357,7 +357,7 @@
     "isMerged": false,
     "municipalityCode": "17361",
     "sizeBytes": 15085,
-    "updatedAt": "2026-12-12T18:01:48.000Z"
+    "updatedAt": "2027-01-02T01:19:55.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_17_17361",
@@ -501,8 +501,8 @@
     "fileName": "A33_25_17Polygon_17361.pmtiles",
     "isMerged": false,
     "municipalityCode": "17361",
-    "sizeBytes": 343331,
-    "updatedAt": "2026-12-11T09:16:24.000Z"
+    "sizeBytes": 343328,
+    "updatedAt": "2027-01-01T06:02:37.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_17_17_17361",

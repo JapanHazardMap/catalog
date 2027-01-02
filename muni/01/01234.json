@@ -176,8 +176,8 @@
     "fileName": "A54_23_01_01234.pmtiles",
     "isMerged": false,
     "municipalityCode": "01234",
-    "sizeBytes": 265701,
-    "updatedAt": "2026-12-12T17:50:16.000Z"
+    "sizeBytes": 265700,
+    "updatedAt": "2027-01-02T01:09:58.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_01_01234",
@@ -405,8 +405,8 @@
     "fileName": "A33_25_01Polygon_01234.pmtiles",
     "isMerged": false,
     "municipalityCode": "01234",
-    "sizeBytes": 86997,
-    "updatedAt": "2026-12-11T08:31:10.000Z"
+    "sizeBytes": 86995,
+    "updatedAt": "2027-01-01T05:22:16.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_23_050_01234",

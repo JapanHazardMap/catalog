@@ -276,8 +276,8 @@
     "fileName": "A54_23_04_04362.pmtiles",
     "isMerged": false,
     "municipalityCode": "04362",
-    "sizeBytes": 9958,
-    "updatedAt": "2026-12-12T17:51:44.000Z"
+    "sizeBytes": 9960,
+    "updatedAt": "2027-01-02T01:11:12.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tohoku_south/A31a_10_25_04_10_04362",
@@ -465,7 +465,7 @@
     "isMerged": false,
     "municipalityCode": "04362",
     "sizeBytes": 120661,
-    "updatedAt": "2026-12-11T08:39:44.000Z"
+    "updatedAt": "2027-01-01T05:29:43.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_22_04_04362",

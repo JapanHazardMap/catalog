@@ -337,7 +337,7 @@
     "isMerged": false,
     "municipalityCode": "22222",
     "sizeBytes": 9451,
-    "updatedAt": "2026-12-12T11:51:10.000Z"
+    "updatedAt": "2027-01-01T08:20:34.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_b_21_22_22222",
@@ -356,8 +356,8 @@
     "fileName": "A46_b_21_22_22222.pmtiles",
     "isMerged": false,
     "municipalityCode": "22222",
-    "sizeBytes": 8822,
-    "updatedAt": "2026-12-12T11:51:30.000Z"
+    "sizeBytes": 8820,
+    "updatedAt": "2027-01-01T08:20:54.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_22_22222",
@@ -376,8 +376,8 @@
     "fileName": "A46_c_21_22_22222.pmtiles",
     "isMerged": false,
     "municipalityCode": "22222",
-    "sizeBytes": 14503,
-    "updatedAt": "2026-12-12T11:51:52.000Z"
+    "sizeBytes": 14504,
+    "updatedAt": "2027-01-01T08:21:11.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_22_22222",
@@ -456,8 +456,8 @@
     "fileName": "A54_23_22_22222.pmtiles",
     "isMerged": false,
     "municipalityCode": "22222",
-    "sizeBytes": 13496,
-    "updatedAt": "2026-12-12T18:04:34.000Z"
+    "sizeBytes": 13498,
+    "updatedAt": "2027-01-02T01:22:06.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_10_25_22_10_22222",
@@ -644,8 +644,8 @@
     "fileName": "A33_25_22Polygon_22222.pmtiles",
     "isMerged": false,
     "municipalityCode": "22222",
-    "sizeBytes": 1424536,
-    "updatedAt": "2026-12-11T09:35:38.000Z"
+    "sizeBytes": 1424532,
+    "updatedAt": "2027-01-01T06:19:16.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_22_22222",

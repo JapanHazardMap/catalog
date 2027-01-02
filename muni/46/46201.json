@@ -516,8 +516,8 @@
     "fileName": "A54_23_46_46201.pmtiles",
     "isMerged": false,
     "municipalityCode": "46201",
-    "sizeBytes": 742761,
-    "updatedAt": "2026-12-12T18:22:30.000Z"
+    "sizeBytes": 742756,
+    "updatedAt": "2027-01-02T01:37:00.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_south/A31a_10_25_46_10_46201",
@@ -662,8 +662,8 @@
     "fileName": "A33_25_46Polygon_46201.pmtiles",
     "isMerged": false,
     "municipalityCode": "46201",
-    "sizeBytes": 5739095,
-    "updatedAt": "2026-12-11T11:15:42.000Z"
+    "sizeBytes": 4807197,
+    "updatedAt": "2027-01-01T07:48:45.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_20_46_46201",

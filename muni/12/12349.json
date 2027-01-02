@@ -216,8 +216,8 @@
     "fileName": "A54_23_12_12349.pmtiles",
     "isMerged": false,
     "municipalityCode": "12349",
-    "sizeBytes": 21205,
-    "updatedAt": "2026-12-12T17:57:26.000Z"
+    "sizeBytes": 21206,
+    "updatedAt": "2027-01-02T01:15:53.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_10_25_12_10_12349",
@@ -426,7 +426,7 @@
     "isMerged": false,
     "municipalityCode": "12349",
     "sizeBytes": 140799,
-    "updatedAt": "2026-12-11T08:59:02.000Z"
+    "updatedAt": "2027-01-01T05:46:21.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_18_12_12349",

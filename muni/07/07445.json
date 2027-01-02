@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "07445",
     "sizeBytes": 12739,
-    "updatedAt": "2026-12-12T11:25:42.000Z"
+    "updatedAt": "2027-01-01T08:17:38.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_b_21_07_07445",
@@ -196,8 +196,8 @@
     "fileName": "A46_b_21_07_07445.pmtiles",
     "isMerged": false,
     "municipalityCode": "07445",
-    "sizeBytes": 14478,
-    "updatedAt": "2026-12-12T11:26:06.000Z"
+    "sizeBytes": 14481,
+    "updatedAt": "2027-01-01T08:17:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_07_07445",
@@ -216,8 +216,8 @@
     "fileName": "A46_c_21_07_07445.pmtiles",
     "isMerged": false,
     "municipalityCode": "07445",
-    "sizeBytes": 20307,
-    "updatedAt": "2026-12-12T11:26:30.000Z"
+    "sizeBytes": 20306,
+    "updatedAt": "2027-01-01T08:18:15.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_07_07445",
@@ -298,7 +298,7 @@
     "isMerged": false,
     "municipalityCode": "07445",
     "sizeBytes": 164746,
-    "updatedAt": "2026-12-11T08:46:14.000Z"
+    "updatedAt": "2027-01-01T05:35:33.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_07_07445",

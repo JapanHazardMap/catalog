@@ -160,6 +160,26 @@
     "updatedAt": "2026-12-09T09:34:10.000Z"
   },
   {
+    "id": "ksj_raw_pmtiles/A48_21_23_23108",
+    "name": "[A48] A48_21_23_23108",
+    "titleJa": "A48",
+    "type": "pmtiles",
+    "url": "/ksj_raw_pmtiles/A48/full/23/A48_21_23_23108.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/ksj_raw_pmtiles/A48/full/23/A48_21_23_23108.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "ksj_raw_pmtiles",
+    "pipelineId": "ksj",
+    "datasetId": "A48",
+    "category": "full",
+    "regionCode": "23",
+    "fileName": "A48_21_23_23108.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "23108",
+    "sizeBytes": 4065,
+    "updatedAt": "2027-01-01T08:24:58.688Z"
+  },
+  {
     "id": "ksj_raw_pmtiles/A49_22_23_zqxCL5MClve1IXJy8j9c5jd8s9fRM2Xh5fAVi__23108",
     "name": "[A49] A49_22_23_zqxCL5MClve1IXJy8j9c5jd8s9fRM2Xh5fAVi__23108",
     "titleJa": "A49",
@@ -196,8 +216,8 @@
     "fileName": "A54_23_23_23108.pmtiles",
     "isMerged": false,
     "municipalityCode": "23108",
-    "sizeBytes": 51162,
-    "updatedAt": "2026-12-12T18:06:14.000Z"
+    "sizeBytes": 51164,
+    "updatedAt": "2027-01-02T01:23:17.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_10_25_23_10_23108",
@@ -343,7 +363,7 @@
     "isMerged": false,
     "municipalityCode": "23108",
     "sizeBytes": 16202,
-    "updatedAt": "2026-12-11T09:39:52.000Z"
+    "updatedAt": "2027-01-01T06:23:29.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_22_23_23108",

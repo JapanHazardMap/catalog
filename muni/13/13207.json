@@ -260,6 +260,26 @@
     "updatedAt": "2026-12-12T16:28:22.000Z"
   },
   {
+    "id": "ksj_raw_pmtiles/A54_23_13_13207",
+    "name": "[A54] A54_23_13_13207",
+    "titleJa": "A54",
+    "type": "pmtiles",
+    "url": "/ksj_raw_pmtiles/A54/full/13/A54_23_13_13207.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/ksj_raw_pmtiles/A54/full/13/A54_23_13_13207.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "ksj_raw_pmtiles",
+    "pipelineId": "ksj",
+    "datasetId": "A54",
+    "category": "full",
+    "regionCode": "13",
+    "fileName": "A54_23_13_13207.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "13207",
+    "sizeBytes": 3777,
+    "updatedAt": "2027-01-02T01:16:50.970Z"
+  },
+  {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_10_25_83_10_13207",
     "name": "[A31a] A31a_10_25_83_10_13207",
     "titleJa": "A31a",
@@ -465,8 +485,8 @@
     "fileName": "A33_25_13Polygon_13207.pmtiles",
     "isMerged": false,
     "municipalityCode": "13207",
-    "sizeBytes": 48737,
-    "updatedAt": "2026-12-11T09:02:18.000Z"
+    "sizeBytes": 48738,
+    "updatedAt": "2027-01-01T05:49:42.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_010_13207",

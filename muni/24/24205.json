@@ -296,8 +296,8 @@
     "fileName": "A54_23_24_24205.pmtiles",
     "isMerged": false,
     "municipalityCode": "24205",
-    "sizeBytes": 90816,
-    "updatedAt": "2026-12-12T18:06:52.000Z"
+    "sizeBytes": 90815,
+    "updatedAt": "2027-01-02T01:23:59.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tokai/A31a_10_25_24_10_24205",
@@ -610,8 +610,8 @@
     "fileName": "A33_25_24Polygon_24205.pmtiles",
     "isMerged": false,
     "municipalityCode": "24205",
-    "sizeBytes": 296457,
-    "updatedAt": "2026-12-11T09:43:50.000Z"
+    "sizeBytes": 296456,
+    "updatedAt": "2027-01-01T06:26:47.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_24_24205",

@@ -177,7 +177,27 @@
     "isMerged": false,
     "municipalityCode": "40217",
     "sizeBytes": 178981,
-    "updatedAt": "2026-12-12T18:18:32.000Z"
+    "updatedAt": "2027-01-02T01:33:38.000Z"
+  },
+  {
+    "id": "ksj_raw_pmtiles_A31a/A31a_10_25_89_10_40217",
+    "name": "[A31a] A31a_10_25_89_10_40217",
+    "titleJa": "A31a",
+    "type": "pmtiles",
+    "url": "/ksj_raw_pmtiles_A31a/A31a/full/40/A31a_10_25_89_10_40217.pmtiles",
+    "publicUrl": "https://japanhazardmap.github.io/ksj_raw_pmtiles_A31a/A31a/full/40/A31a_10_25_89_10_40217.pmtiles",
+    "sourceOrigin": "git",
+    "excludeViewerData": false,
+    "repoName": "ksj_raw_pmtiles_A31a",
+    "pipelineId": "ksj",
+    "datasetId": "A31a",
+    "category": "full",
+    "regionCode": "40",
+    "fileName": "A31a_10_25_89_10_40217.pmtiles",
+    "isMerged": false,
+    "municipalityCode": "40217",
+    "sizeBytes": 4700,
+    "updatedAt": "2027-01-01T03:17:10.902Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_10_25_40_10_40217",
@@ -343,8 +363,8 @@
     "fileName": "A33_25_40Polygon_40217.pmtiles",
     "isMerged": false,
     "municipalityCode": "40217",
-    "sizeBytes": 356060,
-    "updatedAt": "2026-12-11T10:48:14.000Z"
+    "sizeBytes": 356039,
+    "updatedAt": "2027-01-01T07:25:10.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_40_40217",

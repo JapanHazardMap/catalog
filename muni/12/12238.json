@@ -277,7 +277,7 @@
     "isMerged": false,
     "municipalityCode": "12238",
     "sizeBytes": 79045,
-    "updatedAt": "2026-12-12T17:57:24.000Z"
+    "updatedAt": "2027-01-02T01:15:50.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_south/A31a_10_25_12_10_12238",
@@ -422,8 +422,8 @@
     "fileName": "A33_25_12Polygon_12238.pmtiles",
     "isMerged": false,
     "municipalityCode": "12238",
-    "sizeBytes": 1170963,
-    "updatedAt": "2026-12-11T08:58:08.000Z"
+    "sizeBytes": 1170978,
+    "updatedAt": "2027-01-01T05:45:29.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_18_12_12238",

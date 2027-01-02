@@ -196,8 +196,8 @@
     "fileName": "A54_23_23_23216.pmtiles",
     "isMerged": false,
     "municipalityCode": "23216",
-    "sizeBytes": 197206,
-    "updatedAt": "2026-12-12T18:06:12.000Z"
+    "sizeBytes": 197207,
+    "updatedAt": "2027-01-02T01:23:16.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_23Polygon_23216",
@@ -217,7 +217,7 @@
     "isMerged": false,
     "municipalityCode": "23216",
     "sizeBytes": 275282,
-    "updatedAt": "2026-12-11T09:39:44.000Z"
+    "updatedAt": "2027-01-01T06:23:23.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_22_23_23216",

@@ -276,8 +276,8 @@
     "fileName": "A52_23_20Polygon_20430.pmtiles",
     "isMerged": false,
     "municipalityCode": "20430",
-    "sizeBytes": 124727,
-    "updatedAt": "2026-12-12T17:12:08.000Z"
+    "sizeBytes": 124726,
+    "updatedAt": "2027-01-01T08:29:52.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A54_23_20_20430",
@@ -296,8 +296,8 @@
     "fileName": "A54_23_20_20430.pmtiles",
     "isMerged": false,
     "municipalityCode": "20430",
-    "sizeBytes": 8112,
-    "updatedAt": "2026-12-12T18:03:04.000Z"
+    "sizeBytes": 8109,
+    "updatedAt": "2027-01-02T01:20:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_koshinetsu/A31a_20_25_20_10_20430",
@@ -400,8 +400,8 @@
     "fileName": "A33_25_20Polygon_20430.pmtiles",
     "isMerged": false,
     "municipalityCode": "20430",
-    "sizeBytes": 167311,
-    "updatedAt": "2026-12-11T09:26:54.000Z"
+    "sizeBytes": 167312,
+    "updatedAt": "2027-01-01T06:10:42.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_20_20430",

@@ -216,8 +216,8 @@
     "fileName": "A54_23_15_15361.pmtiles",
     "isMerged": false,
     "municipalityCode": "15361",
-    "sizeBytes": 41379,
-    "updatedAt": "2026-12-12T18:01:14.000Z"
+    "sizeBytes": 41381,
+    "updatedAt": "2027-01-02T01:19:28.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_15_15361",
@@ -236,8 +236,8 @@
     "fileName": "A22_16_15_15361.pmtiles",
     "isMerged": false,
     "municipalityCode": "15361",
-    "sizeBytes": 195103,
-    "updatedAt": "2026-12-12T06:20:10.000Z"
+    "sizeBytes": 153832,
+    "updatedAt": "2026-12-25T11:35:42.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_hokuriku/A31a_10_25_15_10_15361",
@@ -508,8 +508,8 @@
     "fileName": "A33_25_15Polygon_15361.pmtiles",
     "isMerged": false,
     "municipalityCode": "15361",
-    "sizeBytes": 130621,
-    "updatedAt": "2026-12-11T09:12:50.000Z"
+    "sizeBytes": 130620,
+    "updatedAt": "2027-01-01T05:58:54.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_150_15361",

@@ -237,7 +237,7 @@
     "isMerged": false,
     "municipalityCode": "31389",
     "sizeBytes": 32171,
-    "updatedAt": "2026-12-12T18:12:30.000Z"
+    "updatedAt": "2027-01-02T01:28:46.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_31_31389",
@@ -465,8 +465,8 @@
     "fileName": "A33_25_31Polygon_31389.pmtiles",
     "isMerged": false,
     "municipalityCode": "31389",
-    "sizeBytes": 400131,
-    "updatedAt": "2026-12-11T10:04:38.000Z"
+    "sizeBytes": 400117,
+    "updatedAt": "2027-01-01T06:46:28.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_010_31389",

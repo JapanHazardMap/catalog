@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "29427",
     "sizeBytes": 55865,
-    "updatedAt": "2026-12-12T18:11:28.000Z"
+    "updatedAt": "2027-01-02T01:27:52.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kansai_south/A31a_10_25_29_10_29427",
@@ -490,8 +490,8 @@
     "fileName": "A33_25_29Polygon_29427.pmtiles",
     "isMerged": false,
     "municipalityCode": "29427",
-    "sizeBytes": 21803,
-    "updatedAt": "2026-12-11T09:58:24.000Z"
+    "sizeBytes": 21804,
+    "updatedAt": "2027-01-01T06:40:30.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_24_010_29427",

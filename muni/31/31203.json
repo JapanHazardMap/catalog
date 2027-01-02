@@ -276,8 +276,8 @@
     "fileName": "A46_a_21_31_31203.pmtiles",
     "isMerged": false,
     "municipalityCode": "31203",
-    "sizeBytes": 18264,
-    "updatedAt": "2026-12-12T12:03:00.000Z"
+    "sizeBytes": 18259,
+    "updatedAt": "2027-01-01T08:21:52.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_31_31203",
@@ -337,7 +337,7 @@
     "isMerged": false,
     "municipalityCode": "31203",
     "sizeBytes": 16955,
-    "updatedAt": "2026-12-12T18:12:30.000Z"
+    "updatedAt": "2027-01-02T01:28:46.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_31_31203",
@@ -565,8 +565,8 @@
     "fileName": "A33_25_31Polygon_31203.pmtiles",
     "isMerged": false,
     "municipalityCode": "31203",
-    "sizeBytes": 659151,
-    "updatedAt": "2026-12-11T10:04:34.000Z"
+    "sizeBytes": 659142,
+    "updatedAt": "2027-01-01T06:46:24.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_010_31203",

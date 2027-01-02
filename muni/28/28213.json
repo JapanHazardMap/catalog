@@ -277,7 +277,7 @@
     "isMerged": false,
     "municipalityCode": "28213",
     "sizeBytes": 18423,
-    "updatedAt": "2026-12-12T18:10:42.000Z"
+    "updatedAt": "2027-01-02T01:27:10.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kansai_north/A31a_10_25_28_10_28213",
@@ -464,8 +464,8 @@
     "fileName": "A33_25_28Polygon_28213.pmtiles",
     "isMerged": false,
     "municipalityCode": "28213",
-    "sizeBytes": 421084,
-    "updatedAt": "2026-12-11T09:55:26.000Z"
+    "sizeBytes": 421079,
+    "updatedAt": "2027-01-01T06:37:21.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_28_28213",

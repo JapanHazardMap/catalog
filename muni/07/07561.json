@@ -276,8 +276,8 @@
     "fileName": "A48_21_07_07561.pmtiles",
     "isMerged": false,
     "municipalityCode": "07561",
-    "sizeBytes": 35541,
-    "updatedAt": "2026-12-12T13:34:30.000Z"
+    "sizeBytes": 35542,
+    "updatedAt": "2027-01-01T08:24:13.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_07Polygon_07561",
@@ -297,7 +297,7 @@
     "isMerged": false,
     "municipalityCode": "07561",
     "sizeBytes": 43887,
-    "updatedAt": "2026-12-11T08:46:22.000Z"
+    "updatedAt": "2027-01-01T05:35:39.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_23_07_07561",

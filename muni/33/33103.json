@@ -316,8 +316,8 @@
     "fileName": "A54_23_33_33103.pmtiles",
     "isMerged": false,
     "municipalityCode": "33103",
-    "sizeBytes": 52659,
-    "updatedAt": "2026-12-12T18:13:32.000Z"
+    "sizeBytes": 52660,
+    "updatedAt": "2027-01-02T01:29:33.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_sanyo/A31a_10_25_33_10_33103",
@@ -546,8 +546,8 @@
     "fileName": "A33_25_33Polygon_33103.pmtiles",
     "isMerged": false,
     "municipalityCode": "33103",
-    "sizeBytes": 377369,
-    "updatedAt": "2026-12-11T10:13:18.000Z"
+    "sizeBytes": 377347,
+    "updatedAt": "2027-01-01T06:53:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_22_33_33103",

@@ -336,8 +336,8 @@
     "fileName": "A46_a_21_07_07204.pmtiles",
     "isMerged": false,
     "municipalityCode": "07204",
-    "sizeBytes": 90815,
-    "updatedAt": "2026-12-12T11:25:42.000Z"
+    "sizeBytes": 90811,
+    "updatedAt": "2027-01-01T08:17:37.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_b_21_07_07204",
@@ -357,7 +357,7 @@
     "isMerged": false,
     "municipalityCode": "07204",
     "sizeBytes": 23617,
-    "updatedAt": "2026-12-12T11:26:06.000Z"
+    "updatedAt": "2027-01-01T08:17:56.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_07_07204",
@@ -377,7 +377,7 @@
     "isMerged": false,
     "municipalityCode": "07204",
     "sizeBytes": 64940,
-    "updatedAt": "2026-12-12T11:26:30.000Z"
+    "updatedAt": "2027-01-01T08:18:14.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_07_07204",
@@ -416,8 +416,8 @@
     "fileName": "A48_21_07_07204.pmtiles",
     "isMerged": false,
     "municipalityCode": "07204",
-    "sizeBytes": 31243,
-    "updatedAt": "2026-12-12T13:34:30.000Z"
+    "sizeBytes": 31245,
+    "updatedAt": "2027-01-01T08:24:13.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A54_23_07_07204",
@@ -436,8 +436,8 @@
     "fileName": "A54_23_07_07204.pmtiles",
     "isMerged": false,
     "municipalityCode": "07204",
-    "sizeBytes": 736088,
-    "updatedAt": "2026-12-12T17:53:04.000Z"
+    "sizeBytes": 736091,
+    "updatedAt": "2027-01-02T01:12:15.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_tohoku_south/A31a_10_25_07_10_07204",
@@ -666,8 +666,8 @@
     "fileName": "A33_25_07Polygon_07204.pmtiles",
     "isMerged": false,
     "municipalityCode": "07204",
-    "sizeBytes": 2193714,
-    "updatedAt": "2026-12-11T08:45:54.000Z"
+    "sizeBytes": 2193712,
+    "updatedAt": "2027-01-01T05:35:14.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_23_07_07204",

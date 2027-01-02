@@ -377,7 +377,7 @@
     "isMerged": false,
     "municipalityCode": "09208",
     "sizeBytes": 40477,
-    "updatedAt": "2026-12-12T17:54:42.000Z"
+    "updatedAt": "2027-01-02T01:13:43.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_north/A31a_10_25_09_10_09208",
@@ -648,8 +648,8 @@
     "fileName": "A33_25_09Polygon_09208.pmtiles",
     "isMerged": false,
     "municipalityCode": "09208",
-    "sizeBytes": 34761,
-    "updatedAt": "2026-12-11T08:50:14.000Z"
+    "sizeBytes": 34763,
+    "updatedAt": "2027-01-01T05:39:03.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_050_09208",

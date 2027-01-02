@@ -216,8 +216,8 @@
     "fileName": "A52_23_20Polygon_20413.pmtiles",
     "isMerged": false,
     "municipalityCode": "20413",
-    "sizeBytes": 55860,
-    "updatedAt": "2026-12-12T17:12:18.000Z"
+    "sizeBytes": 55862,
+    "updatedAt": "2027-01-01T08:30:03.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A22/A22_16_20_20413",
@@ -236,8 +236,8 @@
     "fileName": "A22_16_20_20413.pmtiles",
     "isMerged": false,
     "municipalityCode": "20413",
-    "sizeBytes": 39776,
-    "updatedAt": "2026-12-12T06:32:32.000Z"
+    "sizeBytes": 11878,
+    "updatedAt": "2026-12-25T11:40:16.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A33/A33_25_20Polygon_20413",
@@ -256,8 +256,8 @@
     "fileName": "A33_25_20Polygon_20413.pmtiles",
     "isMerged": false,
     "municipalityCode": "20413",
-    "sizeBytes": 226421,
-    "updatedAt": "2026-12-11T09:26:46.000Z"
+    "sizeBytes": 226429,
+    "updatedAt": "2027-01-01T06:10:33.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_N10/N10_24_20_20413",

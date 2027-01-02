@@ -216,8 +216,8 @@
     "fileName": "A46_a_21_42_42321.pmtiles",
     "isMerged": false,
     "municipalityCode": "42321",
-    "sizeBytes": 12539,
-    "updatedAt": "2026-12-12T12:19:40.000Z"
+    "sizeBytes": 12540,
+    "updatedAt": "2027-01-01T08:22:48.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_42_42321",
@@ -297,7 +297,7 @@
     "isMerged": false,
     "municipalityCode": "42321",
     "sizeBytes": 18801,
-    "updatedAt": "2026-12-12T18:19:48.000Z"
+    "updatedAt": "2027-01-02T01:34:50.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_10_25_42_10_42321",
@@ -421,8 +421,8 @@
     "fileName": "A33_25_42Polygon_42321.pmtiles",
     "isMerged": false,
     "municipalityCode": "42321",
-    "sizeBytes": 273085,
-    "updatedAt": "2026-12-11T10:57:18.000Z"
+    "sizeBytes": 273099,
+    "updatedAt": "2027-01-01T07:33:04.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_42_42321",

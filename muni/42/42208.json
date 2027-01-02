@@ -177,7 +177,7 @@
     "isMerged": false,
     "municipalityCode": "42208",
     "sizeBytes": 133926,
-    "updatedAt": "2026-12-12T12:19:38.000Z"
+    "updatedAt": "2027-01-01T08:22:46.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A46_c_21_42_42208",
@@ -197,7 +197,7 @@
     "isMerged": false,
     "municipalityCode": "42208",
     "sizeBytes": 97589,
-    "updatedAt": "2026-12-12T12:19:58.000Z"
+    "updatedAt": "2027-01-01T08:23:04.000Z"
   },
   {
     "id": "ksj_raw_pmtiles/A47_21_42_42208",
@@ -277,7 +277,7 @@
     "isMerged": false,
     "municipalityCode": "42208",
     "sizeBytes": 22731,
-    "updatedAt": "2026-12-12T18:19:48.000Z"
+    "updatedAt": "2027-01-02T01:34:50.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_10_25_42_10_42208",
@@ -401,8 +401,8 @@
     "fileName": "A33_25_42Polygon_42208.pmtiles",
     "isMerged": false,
     "municipalityCode": "42208",
-    "sizeBytes": 775820,
-    "updatedAt": "2026-12-11T10:57:10.000Z"
+    "sizeBytes": 775815,
+    "updatedAt": "2027-01-01T07:32:57.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_42_42208",

@@ -316,8 +316,8 @@
     "fileName": "A54_23_09_09386.pmtiles",
     "isMerged": false,
     "municipalityCode": "09386",
-    "sizeBytes": 37310,
-    "updatedAt": "2026-12-12T17:54:42.000Z"
+    "sizeBytes": 37307,
+    "updatedAt": "2027-01-02T01:13:43.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kanto_north/A31a_10_25_09_10_09386",
@@ -547,7 +547,7 @@
     "isMerged": false,
     "municipalityCode": "09386",
     "sizeBytes": 57769,
-    "updatedAt": "2026-12-11T08:50:14.000Z"
+    "updatedAt": "2027-01-01T05:39:03.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A53/A53_25_100_09386",

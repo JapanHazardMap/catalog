@@ -216,8 +216,8 @@
     "fileName": "A54_23_40_40213.pmtiles",
     "isMerged": false,
     "municipalityCode": "40213",
-    "sizeBytes": 31544,
-    "updatedAt": "2026-12-12T18:18:44.000Z"
+    "sizeBytes": 31542,
+    "updatedAt": "2027-01-02T01:33:46.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_kyushu_north/A31a_10_25_40_10_40213",
@@ -341,8 +341,8 @@
     "fileName": "A33_25_40Polygon_40213.pmtiles",
     "isMerged": false,
     "municipalityCode": "40213",
-    "sizeBytes": 136671,
-    "updatedAt": "2026-12-11T10:48:36.000Z"
+    "sizeBytes": 136673,
+    "updatedAt": "2027-01-01T07:25:30.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_40_40213",

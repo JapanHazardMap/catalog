@@ -336,8 +336,8 @@
     "fileName": "A54_23_39_39206.pmtiles",
     "isMerged": false,
     "municipalityCode": "39206",
-    "sizeBytes": 35554,
-    "updatedAt": "2026-12-12T18:17:08.000Z"
+    "sizeBytes": 35555,
+    "updatedAt": "2027-01-02T01:32:32.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A31a_shikoku/A31a_10_25_39_20_39206",
@@ -441,7 +441,7 @@
     "isMerged": false,
     "municipalityCode": "39206",
     "sizeBytes": 1150428,
-    "updatedAt": "2026-12-11T10:43:32.000Z"
+    "updatedAt": "2027-01-01T07:20:33.000Z"
   },
   {
     "id": "ksj_raw_pmtiles_A40/A40_16_39_39206",
